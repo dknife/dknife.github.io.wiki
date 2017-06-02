@@ -10,7 +10,8 @@ Today's Moon Phase
 Moon Phase
 
 Conjugate Gradient Explained in Korean
-An Introduction to the Conjugate Gradient Method without the Agonizing Pain (Korean)
+
+[An Introduction to the Conjugate Gradient Method without the Agonizing Pain (Korean)](http://dknife.github.io/documentsShare/CGMethod.pdf)
 
 Contact
 
