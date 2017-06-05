@@ -1,10 +1,10 @@
 ### International Journal Articles (1st Author or Corresponding Author)
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim, Gyeong-Tae Nam.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf"><strong>GPU-based object identification in large-scale images for real-time radar signal analysis</strong></a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf">GPU-based object identification in large-scale images for real-time radar signal analysis</a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
 
 Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2016JoSC_GPUTSP_proof.pdf"><strong>GPU-based parallel genetic approach to large-scale travelling salesman problem<strong></a>, Journal of Supercomputing, 72(11):4399-4414, Springer, Nov., 2016.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2016JoSC_GPUTSP_proof.pdf">GPU-based parallel genetic approach to large-scale travelling salesman problem</a>, Journal of Supercomputing, 72(11):4399-4414, Springer, Nov., 2016.
 
 
 <strong>Young-Min Kang</strong>, Do-Hoon Lee, Hwan-Gue Cho.
@@ -23,13 +23,19 @@ Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 <strong>Young-Min Kang</strong>, Hwan-Gue Cho.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2004Presence_ComplexVirtualCloth.pdf">Real-time Animation of Complex Virtual Cloth with Physical Plausibility and Numerical Stability, PRESENCE - Teleoperators and Virtual Environments, 13(6): 668-680, MIT Press, Dec. 2004.
 
-<li><span style="background-color:transparent;font-size:10pt"><strong>Y.-M. Kang</strong>, J.-H. Choi, H.-G Cho, D.-H. Lee.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2001TVC_wrinkedCloth.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="TVC2001.pdf">An Efficient Animation of Wrinkled Cloth with Approximate Implicit Integration</a><span style="background-color:transparent;font-size:10pt">, The Visual Computer Journal, 17(3):147-157, Springer, May 2001.</span></li>
-	<li><span style="background-color:transparent;font-size:10pt"><strong>Y.-M. Kang</strong>, H.-G Cho, E.-T. Lee.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/blob/master/AA1999JVCA_PlanarHopper.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="JVCA1999.pdf">An Efficient Control over Human Running Animation with Extension of Planar Hopper Model</a><span style="background-color:transparent;font-size:10pt">, Journal of Visualization and Computer Animation, 10(4):215-224, John Wiley, Nov. 1999.</span></li>
-	</ul>
-	
-	<ul>International Journal Articles of My Students</ul>		
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">S.-M. Song, <strong>Y.-M. Kang</strong>, K.-H. Lee, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2014IJSEIA_TreeAnimation.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="IJSEIA2014.pdf">GPU-driven Parallel Processing for Realtime Creation of Tree Animation</a><span style="background-color:transparent;font-size:10pt">, International Journal of Software Engineering and Its Applications, 8(6):183-194, June 2014.</span></li>
+<strong>Young-Min Kang</strong>, Jeong-Hyeon Choi, Hwan-Gue Cho, Do-Hoon Lee.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2001TVC_wrinkedCloth.pdf">An Efficient Animation of Wrinkled Cloth with Approximate Implicit Integration</a><span style="background-color:transparent;font-size:10pt">, The Visual Computer Journal, 17(3):147-157, Springer, May 2001.
+
+
+<strong>Young-Min Kang</strong>, Hwan-Gue Cho, Ee-Taek Lee.</span>
+<a href="https://github.com/dknife/publishedPapers/blob/master/AA1999JVCA_PlanarHopper.pdf">An Efficient Control over Human Running Animation with Extension of Planar Hopper Model</a>, Journal of Visualization and Computer Animation, 10(4):215-224, John Wiley, Nov. 1999.
+
+### International Journal Articles of My Students
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Kang-Hyuk Lee, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2014IJSEIA_TreeAnimation.pdf">GPU-driven Parallel Processing for Realtime Creation of Tree Animation</a>, International Journal of Software Engineering and Its Applications, 8(6):183-194, June 2014.
+
+
 		<li><span style="background-color:transparent;font-size:10pt">S. Kang, S.-Y. Ok, <strong>Y.-M. Kang</strong>.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_SKang_MusicGeneration.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 AMG.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 436-443, Springer, 2012.</span></li>
 		<li><span style="background-color:transparent;font-size:10pt">S.-M Song, <strong>Y.-M. Kang</strong>, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 483-490, Springer, 2012.</span></li>
 		<li><span style="background-color:transparent;font-size:10pt">S.-M Song, <strong>Y.-M. Kang</strong>, E.-J. Lee, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 475-482, Springer, 2012.</span></li>
