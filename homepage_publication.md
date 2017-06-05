@@ -50,9 +50,9 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 
 <a id="IConf" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>
 
-### International Conferences
+## International Conferences
 
-#### My 1st-Authored International Conference Papers
+### My 1st-Authored International Conference Papers
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim and Gyung-Tae Nam.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf">A Parallel Approach to Object Identification in Large-scale Images, ICESS 2016, Japan, 14 Nov. 2016.
@@ -146,63 +146,101 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <strong>강영민</strong>, 조환규,
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KOCON_PaperAnimation.pdf">실시간 환경에서의 사실적 종이 시뮬레이션</a>, 한국콘텐츠학회지, 6(1):47-53, 한국콘텐츠학회, 2008.3.
 
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 옥수열. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2007KIMICS_MobileTaskPrediction.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">모바일 사용자 작업 예측 모델 및 정확도 평가 기법</a>, 한국해양정보통신학회논문지, 11(9)):1742-1748, 한국해양정보통신학회, 2007.9.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2007KIMICS_HierarchicalSimulation.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">실시간 옷감 애니메이션과 LOD 제어를 위한 계층적 시뮬레이션</a>, 한국해양정보통신학회논문지, 11(3):479-485, 한국해양정보통신학회, 2007.3.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2006KIMICS_ImaginaryWallForRacing.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">가상 벽과 충격 모델에 기반한 단순하지만 효과적인 레이싱 게임용 차량 바퀴 시뮬레이션 기법</a>, 한국해양정보통신학회논문지, 10(10):1758-1764, 한국해양정보통신학회, 2006.10.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2005KIMICS_ParallelClothSimulation.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">안정적이고 병렬화가 용이한 옷감 애니메이션 기법</a>, 한국해양정보통신학회논문지, 9(5):995-1001, 한국해양정보통신학회, 2005.8.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 조환규, 박찬종. <a href="https://github.com/dknife/publishedPapers/raw/master/BA1999KCGS_StableCloth.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">비정형 물체의 실시간 애니메이션을 위한 안정적 질량-스프링 모델</a>, 한국컴퓨터그래픽스학회논문지, 5(1):27-33, 한국컴퓨터 그래픽스학회, 1999.6.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 박선진, 조환규. <a href="https://github.com/dknife/publishedPapers/raw/master/BA1998KCGS-HoppingModel.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국컴퓨터그래픽스학회 논문지, 4(2):1-13, 한국컴퓨터 그래픽스학회, 1998.12.</span></li>
-	</ul>
-	
-	<ul>Coauthored Domestic Journal Articles</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">옥수열, 강영민.<a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KIMICS_AnimationGenerator.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none"> 게임 캐릭터를 위한 자동동작생성기의 개발과 응용</a>, 한국해양정보통신학회논문지, 12(8):1363-1369, 한국해양정보통신학회, 2008.8.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">황원택, 강영민, <a href="https://github.com/dknife/publishedPapers/raw/master/BA2004KCGS_NoiseTexture.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">게임환경에서 동작하는 실시간 불 애니메이션을 위한 잡음 기반 텍스쳐 생성 기법</a>, 한국컴퓨터게임학회논문지, 1(4):36-44, 한국컴퓨터게임학회, 2004.6.</span></li>
-	</ul>
-	
-	<h3>
-	<a id="DConf" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>Domestic Conference</h3>
+<strong>강영민</strong>, 옥수열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2007KIMICS_MobileTaskPrediction.pdf">모바일 사용자 작업 예측 모델 및 정확도 평가 기법</a>, 한국해양정보통신학회논문지, 11(9)):1742-1748, 한국해양정보통신학회, 2007.9.
+
+<strong>강영민</strong>. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2007KIMICS_HierarchicalSimulation.pdf">실시간 옷감 애니메이션과 LOD 제어를 위한 계층적 시뮬레이션</a>, 한국해양정보통신학회논문지, 11(3):479-485, 한국해양정보통신학회, 2007.3.
+
+<strong>강영민</strong>. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2006KIMICS_ImaginaryWallForRacing.pdf">가상 벽과 충격 모델에 기반한 단순하지만 효과적인 레이싱 게임용 차량 바퀴 시뮬레이션 기법</a>, 한국해양정보통신학회논문지, 10(10):1758-1764, 한국해양정보통신학회, 2006.10.
+
+<strong>강영민</stront>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2005KIMICS_ParallelClothSimulation.pdf">안정적이고 병렬화가 용이한 옷감 애니메이션 기법</a>, 한국해양정보통신학회논문지, 9(5):995-1001, 한국해양정보통신학회, 2005.8.
+
+<strong>강영민</strong>, 조환규, 박찬종. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA1999KCGS_StableCloth.pdf">비정형 물체의 실시간 애니메이션을 위한 안정적 질량-스프링 모델</a>, 한국컴퓨터그래픽스학회논문지, 5(1):27-33, 한국컴퓨터 그래픽스학회, 1999.6.
+
+<strong>강영민</strong>, 박선진, 조환규. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA1998KCGS-HoppingModel.pdf">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국컴퓨터그래픽스학회 논문지, 4(2):1-13, 한국컴퓨터 그래픽스학회, 1998.12.
+
+###Coauthored Domestic Journal Articles
+
+옥수열, <strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KIMICS_AnimationGenerator.pdf"> 게임 캐릭터를 위한 자동동작생성기의 개발과 응용</a>, 한국해양정보통신학회논문지, 12(8):1363-1369, 한국해양정보통신학회, 2008.8.
+
+황원택, <strong>강영민</strong>,
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2004KCGS_NoiseTexture.pdf">게임환경에서 동작하는 실시간 불 애니메이션을 위한 잡음 기반 텍스쳐 생성 기법</a>, 한국컴퓨터게임학회논문지, 1(4):36-44, 한국컴퓨터게임학회, 2004.6.
+
+## Domestic Conference
 		
-	<ul>My 1-st Authored Domestic Conference Papers</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2011_HarmonicOscillationForCloth.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">조화진동 모델을 통한 대규모 질량-스프링 시뮬레이션의 수치안정성 개선 및 병렬처리</a>, 2011년도 한국융합소프트웨어학회 추계학술발표대회 논문집, 한국융합소프트웨어학회, 2011.12.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 조창식. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_CrowdForming.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">무리 이동 개체의 군집 형태 제어 기법</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 김성수, 남승우. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2009KCGS_ClothRendering.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">직조 기반 비등방 반사를 이용한 의류 렌더링</a>, 2009년 한국게임학회 추계학술대회 논문집, 한국게임학회, 2009.10.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 강정훈, 김성수. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2009Graphics_ClothRendering.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">의류객체의 사실적인 렌더링 기법</a>, 한국컴퓨터그래픽스학회 추계학술대회 논문집 2009, pp. 15-16, 한국컴퓨터그래픽스학회, 2009.10.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, <a href="https://github.com/dknife/publishedPapers/raw/master/BB2006KOCON_MobileInterface.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">효율적인 모바일 서비스를 위한 적응적 사용자 인터페이스 기술</a>, 2006 한국콘텐츠학회추계종합학술대회논문집, 4(2):25-28, 한국콘텐츠학회, 2006, 11.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, <a href="https://github.com/dknife/publishedPapers/raw/master/BB2003_ClothCollision.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">효율적인 옷감 애니메이션 및 충돌 처리 기법</a>, 2003년도 컴퓨터소사이어티 추계학술대회논문집, 26(2):125-128, 대한전자공학회, 2003.11. (우수논문발표상)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 조환규. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2003KISS_RealtimeCloth.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">실시간 환경에서의 사실적인 옷감 애니메이션</a>, 한국정보학회 춘계 학술발표논문집(B), pp.166-168, 한국정보과학회, 2003.4.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 배경수, 조환규, 박찬종. <a href="https://github.com/dknife/publishedPapers/raw/master/BB1999KCGS_stableCloth.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">안정적인 질량-스프링 모델을 이용한 빠르고 사실적인 옷감 애니메이션</a>, 한국 컴퓨터 그래픽스 학회 학술대회 논문집, pp. 50-57, 한국컴퓨터 그래픽스학회, 1999.8. (우수논문상)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 박선진, 조환규. <a href="https://github.com/dknife/publishedPapers/raw/master/BB1998KCGS_hopperModel.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국 컴퓨터 그래픽스 학회 학술대회 논문집, pp. 148-162, 한국컴퓨터 그래픽스학회, 1998.8.</span></li>
-	</ul>
+###My 1-st Authored Domestic Conference Papers
 
-	<ul>Domestic Conference Papers of My Students</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">강세민, 강영민, 조창식. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_SKang_Agents.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">집단 행동 제어를 위한 가이드 에이전트 모델</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29. (우수논문상)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강정훈, 전주희, 강영민, 옥수열. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricAnimation.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">고수준 매개 변수를 이용한 자동 동작 생성 도구 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):395-398, 한국멀티미디어학회, 2007.11</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">송지훈, 박창준, 강영민, 옥수열. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_GameWithGaitEngine.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">자동 동작 생성 엔진을 이용한 게임 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):399-402, 한국멀티미디어학회, 2007.11</span></li>
-	</ul>
-	
-	<ul>Coauthored Domestic Conference Papers</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">옥수열, 강영민, 이응주. 추영열. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricCharacterGait.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">계층적 매개함수를 이용한 캐릭터 보행 동작 자동 생성</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):64-67, 한국멀티미디어학회, 2007.11 (우수논문상)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">황미녕, 강영민, 조환규. <a href="https://github.com/dknife/publishedPapers/raw/master/BB2000KISS_SequenceSimilarity.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">서열정보의 유사성 검사를 위한 가시화 도구</a>, 한국정보과학회 학술발표논문집, 27(2):27-33, 한국정보과학회, 2000.10.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">장철진, 강영민, 정태락, 조환규, <a href="https://github.com/dknife/publishedPapers/raw/master/BB2004KISS_MedicalImaging.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">의료영상 정보표현 및 분석을 위한 컴포넌트웨어 개발</a>, 한국정보과학회 학술발표 논문집, pp.286-288, 한국정보과학회, 2004. 4.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">박재권, 강영민, 김성수, 조환규. <a href="https://github.com/dknife/publishedPapers/raw/master/BB1997KISS_EnergyConstraints.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">에너지 제한조건을 이용한 캐릭터 애니메이션 기법</a>. 한국정보과학회 학술대회 논문집, 24(2):587-590, 1997.</span></li>
-	</ul>
+<strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011_HarmonicOscillationForCloth.pdf">조화진동 모델을 통한 대규모 질량-스프링 시뮬레이션의 수치안정성 개선 및 병렬처리</a>, 2011년도 한국융합소프트웨어학회 추계학술발표대회 논문집, 한국융합소프트웨어학회, 2011.12.
 
-	<h3>
-	<a id="Thesis and Books" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>Thesis and Books</h3>
-		<ul>Thesis</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">Young-Min Kang. Real-time Cloth Animation with Physical Plausibility and Numerical Stability, 부산대학교 이학박사 학위논문, 부산대학교, 2003.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">Young-Min Kang. 평면 뜀뛰기 모델과 에너지 제한 조건을 이용한 효율적인 인간 주행 동작 생성을 위한 제어 기법, 부산대학교 이학석사 학위논문, 부산대학교, 1999.</span></li></ul>
-	</ul>
+<strong>강영민</strong>, 조창식. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_CrowdForming.pdf">무리 이동 개체의 군집 형태 제어 기법</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29.
 
-		<ul>Books</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. 게임 개발자를 위한 수학과 OpenGL 프로그래밍, GS인터비전, 2015.5. 20. (ISBN 978-11-5576-067-3)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">구자영, 강영민, 고찬, 권오봉, 김욱현, 백낙훈 譯 (E. Angel 著). OpenGL을 이용한 컴퓨터 그래픽스 5판, 사이텍미디어, 2009. 1. (ISBN 978-89-5550-181-0)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. 게임제작 기술 동향, 2003년 디지털콘텐츠 산업백서, 소프트웨어진흥원, 2004</span></li>
-	</ul>
-      </section>
+<strong>강영민</strong>, 김성수, 남승우. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2009KCGS_ClothRendering.pdf">직조 기반 비등방 반사를 이용한 의류 렌더링</a>, 2009년 한국게임학회 추계학술대회 논문집, 한국게임학회, 2009.10.
+
+<strong>강영민</strong>, 강정훈, 김성수. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2009Graphics_ClothRendering.pdf">의류객체의 사실적인 렌더링 기법</a>, 한국컴퓨터그래픽스학회 추계학술대회 논문집 2009, pp. 15-16, 한국컴퓨터그래픽스학회, 2009.10.
+
+<strong>강영민</strong>, 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2006KOCON_MobileInterface.pdf">효율적인 모바일 서비스를 위한 적응적 사용자 인터페이스 기술</a>, 2006 한국콘텐츠학회추계종합학술대회논문집, 4(2):25-28, 한국콘텐츠학회, 2006, 11.
+
+
+<strong>강영민</strong>, 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2003_ClothCollision.pdf">효율적인 옷감 애니메이션 및 충돌 처리 기법</a>, 2003년도 컴퓨터소사이어티 추계학술대회논문집, 26(2):125-128, 대한전자공학회, 2003.11. (우수논문발표상)
+
+
+<strong>강영민</strong>, 조환규. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2003KISS_RealtimeCloth.pdf">실시간 환경에서의 사실적인 옷감 애니메이션</a>, 한국정보학회 춘계 학술발표논문집(B), pp.166-168, 한국정보과학회, 2003.4.
+
+<strong>강영민</strong>, 배경수, 조환규, 박찬종. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB1999KCGS_stableCloth.pdf">안정적인 질량-스프링 모델을 이용한 빠르고 사실적인 옷감 애니메이션</a>, 한국 컴퓨터 그래픽스 학회 학술대회 논문집, pp. 50-57, 한국컴퓨터 그래픽스학회, 1999.8. (우수논문상)
+
+<strong>강영민</strong>, 박선진, 조환규. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB1998KCGS_hopperModel.pdf">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국 컴퓨터 그래픽스 학회 학술대회 논문집, pp. 148-162, 한국컴퓨터 그래픽스학회, 1998.8.
+
+
+### Domestic Conference Papers of My Students
+
+강세민, <strong>강영민</strong>, 조창식. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_SKang_Agents.pdf">집단 행동 제어를 위한 가이드 에이전트 모델</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29. (우수논문상)
+
+강정훈, 전주희, <strong>강영민</strong>, 옥수열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricAnimation.pdf">고수준 매개 변수를 이용한 자동 동작 생성 도구 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):395-398, 한국멀티미디어학회, 2007. 11.
+
+송지훈, 박창준, <strong>강영민</strong>, 옥수열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_GameWithGaitEngine.pdf">자동 동작 생성 엔진을 이용한 게임 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):399-402, 한국멀티미디어학회, 2007.11.
+
+### Coauthored Domestic Conference Papers
+
+옥수열, <strong>강영민</strong>, 이응주. 추영열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricCharacterGait.pdf">계층적 매개함수를 이용한 캐릭터 보행 동작 자동 생성</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):64-67, 한국멀티미디어학회, 2007.11 (우수논문상)
+
+황미녕, <strong>강영민</strong>, 조환규. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2000KISS_SequenceSimilarity.pdf">서열정보의 유사성 검사를 위한 가시화 도구</a>, 한국정보과학회 학술발표논문집, 27(2):27-33, 한국정보과학회, 2000.10.
+
+장철진, <strong>강영민</strong>, 정태락, 조환규, 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2004KISS_MedicalImaging.pdf">의료영상 정보표현 및 분석을 위한 컴포넌트웨어 개발</a>, 한국정보과학회 학술발표 논문집, pp.286-288, 한국정보과학회, 2004. 4.
+
+박재권, <strong>강영민</strong>, 김성수, 조환규. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB1997KISS_EnergyConstraints.pdf">에너지 제한조건을 이용한 캐릭터 애니메이션 기법</a>. 한국정보과학회 학술대회 논문집, 24(2):587-590, 1997.
+
+
+## Thesis
+
+<strong>Young-Min Kang</strong>. Real-time Cloth Animation with Physical Plausibility and Numerical Stability, 부산대학교 이학박사 학위논문, 부산대학교, 2003.
+
+<strong>강영민</strong>.평면 뜀뛰기 모델과 에너지 제한 조건을 이용한 효율적인 인간 주행 동작 생성을 위한 제어 기법, 부산대학교 이학석사 학위논문, 부산대학교, 1999.
+
+## 저역서
+
+<string>강영민</string>. 게임 개발자를 위한 수학과 OpenGL 프로그래밍, GS인터비전, 2015.5. 20. (ISBN 978-11-5576-067-3)
+구자영, <string>강영민</string>, 고찬, 권오봉, 김욱현, 백낙훈 譯 (E. Angel 著). OpenGL을 이용한 컴퓨터 그래픽스 5판, 사이텍미디어, 2009. 1. (ISBN 978-89-5550-181-0)
+
+<string>강영민<string>. 게임제작 기술 동향, 2003년 디지털콘텐츠 산업백서, 소프트웨어진흥원, 2004
