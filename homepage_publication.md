@@ -36,13 +36,19 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Kang-Hyuk Lee, Soo-Yol Ok.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2014IJSEIA_TreeAnimation.pdf">GPU-driven Parallel Processing for Realtime Creation of Tree Animation</a>, International Journal of Software Engineering and Its Applications, 8(6):183-194, June 2014.
 
 
-		<li><span style="background-color:transparent;font-size:10pt">S. Kang, S.-Y. Ok, <strong>Y.-M. Kang</strong>.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_SKang_MusicGeneration.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 AMG.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 436-443, Springer, 2012.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">S.-M Song, <strong>Y.-M. Kang</strong>, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 483-490, Springer, 2012.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">S.-M Song, <strong>Y.-M. Kang</strong>, E.-J. Lee, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 475-482, Springer, 2012.</span></li>
-	</ul>
-	
-	<h3>
-	<a id="IConf" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>International Conferences</h3>
+Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, Communications in Computer and Information Science, vol. 346. pp. 436-443, Springer, 2012.
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Soo-Youl Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a>, Communications in Computer and Information Science, vol. 346. pp. 483-490, Springer, 2012.
+
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 475-482, Springer, 2012.
+
+<a id="IConf" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>
+
+International Conferences</h3>
 	<ul>My 1st-Authored International Conference Papers</ul>	
 	<ul>
 		<li><span style="background-color:transparent;font-size:10pt"><strong>Y.-M. Kang</strong>, Sung-Soo Kim and Gyung-Tae Nam.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="ABICESS2016.pdf">A Parallel Approach to Object Identification in Large-scale Images</a><span style="background-color:transparent;font-size:10pt">, ICESS 2016, Japan, 14 Nov. 2016.</span></li>
