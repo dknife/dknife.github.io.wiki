@@ -4,9 +4,9 @@ Young-Min's lectures
 
 ### 2017 Spring Lectures 
 
-Java Programming GitHub Page 
+[Java Programming](https://github.com/dknife/OOP2017Java/wiki)
 
-Physics-based Modeling GitHub Page 
+[Physics-based Modeling](https://github.com/dknife/PBM2017/wiki)
 
 ### 2016 Fall Lectures 
 
