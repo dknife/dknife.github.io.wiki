@@ -3,7 +3,7 @@
 <strong>Young-Min Kang</strong>, Sung-Soo Kim, Gyeong-Tae Nam.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf"><strong>GPU-based object identification in large-scale images for real-time radar signal analysis</strong></a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
 
-Semin Kang, Sung-Soo Kim, Jongho Won, Young-Min Kang</strong>.
+Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2016JoSC_GPUTSP_proof.pdf"><strong>GPU-based parallel genetic approach to large-scale travelling salesman problem<strong></a>, Journal of Supercomputing, 72(11):4399-4414, Springer, Nov., 2016.
 
 
