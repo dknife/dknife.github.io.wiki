@@ -2,6 +2,6 @@
 
 Young-Min's Research Homepage
 
-[Publication]() |
-[Research]() |
+[Publication](homepage_publication) |
+[Research](homepage_research) |
 [Back Home](https://github.com/dknife/dknife.github.io/wiki)
