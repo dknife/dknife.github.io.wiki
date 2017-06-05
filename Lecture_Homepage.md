@@ -10,16 +10,16 @@ Young-Min's lectures
 
 ### 2016 Fall Lectures 
 
-Math for Game Programming GitHub Page 
+[Math for Game Programming](https://github.com/dknife/201602_GameMath/wiki)
 
-3D Graphics Programming GitHub Page 
+[3D Graphics Programming](https://github.com/dknife/201602_Graphics/wiki)
 
 
 ### 2016 Spring Lectures 
 
-Java Programming GitHub Page 
+[Java Programming](https://github.com/dknife/2016LecOOPJava/wiki)
 
-Physics-based Modeling GitHub Page 
+[Physics-based Modeling](https://github.com/dknife/2016LecPBM/wiki)
 
 ### 2015 Fall Lectures 
 
