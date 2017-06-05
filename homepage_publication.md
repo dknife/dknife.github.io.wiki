@@ -48,8 +48,10 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 
 <a id="IConf" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>
 
-International Conferences</h3>
-	<ul>My 1st-Authored International Conference Papers</ul>	
+### International Conferences
+
+#### My 1st-Authored International Conference Papers
+
 	<ul>
 		<li><span style="background-color:transparent;font-size:10pt"><strong>Y.-M. Kang</strong>, Sung-Soo Kim and Gyung-Tae Nam.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="ABICESS2016.pdf">A Parallel Approach to Object Identification in Large-scale Images</a><span style="background-color:transparent;font-size:10pt">, ICESS 2016, Japan, 14 Nov. 2016.</span></li>
 		<li><span style="background-color:transparent;font-size:10pt"><strong>Y.-M. Kang</strong> and Chang-Sik Cho.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AB2012CASA_PhotorealisticCloth.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CASA2012.pdf">Photorealistic Cloth in Realtime Applications</a><span style="background-color:transparent;font-size:10pt">, CASA 2012, Singapore, 9 May 2012. (Published in Computer Animation and Virtual Worlds)</span></li>
