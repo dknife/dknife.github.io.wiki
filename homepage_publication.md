@@ -1,9 +1,3 @@
-  <body>
-    <div class="wrapper">
-      
-	<h3>
-	<a id="IJournal" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>International Journals</h3>
-	
 	<ul>International Journal Articles (1st Author or Corresponding Author)</ul>
 	<ul>
 		<li><span style="background-color:transparent;font-size:10pt"><strong>Y.-M. Kang</strong>, S.-S. Kim, G.-T. Nam.&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="MTAP2014.pdf">GPU-based object identification in large-scale images for real-time radar signal analysis</a><span style="background-color:transparent;font-size:10pt">, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.</span></li>
@@ -130,5 +124,3 @@
 		<li><span style="background-color:transparent;font-size:10pt">강영민. 게임제작 기술 동향, 2003년 디지털콘텐츠 산업백서, 소프트웨어진흥원, 2004</span></li>
 	</ul>
       </section>
-    </div>
-    </body>
