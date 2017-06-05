@@ -1,7 +1,7 @@
 ### International Journal Articles (1st Author or Corresponding Author)
 
 <strong>Y.-M. Kang</strong>, S.-S. Kim, G.-T. Nam.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf" title="MTAP2014.pdf"><it>GPU-based object identification in large-scale images for real-time radar signal analysis</it></a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf" title="MTAP2014.pdf"><strong>GPU-based object identification in large-scale images for real-time radar signal analysis</strong></a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
 
 
 
