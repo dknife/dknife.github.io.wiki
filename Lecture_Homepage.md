@@ -1,0 +1,37 @@
+Young-Min's lectures
+
+### 2017 Spring Lectures 
+
+Java Programming GitHub Page 
+
+Physics-based Modeling GitHub Page 
+
+### 2016 Fall Lectures 
+
+Math for Game Programming GitHub Page 
+
+3D Graphics Programming GitHub Page 
+
+
+### 2016 Spring Lectures 
+
+Java Programming GitHub Page 
+
+Physics-based Modeling GitHub Page 
+
+### 2015 Fall Lectures 
+
+Math for Game Programming GitHub Page 
+
+3D Graphics Programming GitHub Page 
+
+### 2015 Spring Lectures 
+
+Java Programming GitHub Page 
+
+Physics-based Modeling GitHub Page 
+
+
+### Contact
+
+Send your email to young.min.kang at gmail.com.
