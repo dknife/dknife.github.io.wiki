@@ -1,3 +1,5 @@
+## International Journal
+
 ### International Journal Articles (1st Author or Corresponding Author)
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim, Gyeong-Tae Nam.
@@ -103,28 +105,47 @@ Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 Semin Kang, Sung-Soo Kim, <strong>Young-Min Kang</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_SKang_BCSCX.pdf">An Improved Sequential Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICOCE 2014, Shenzhen, 2014.
 
+Tae-Hyeong Kim, <strong>Young-Min Kang</strong>, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_THKim_Crowd.pdf">An Efficient Simulation of Massive Crowd with Navigation and Affordance Fields</a>, ICOCE 2014, Shenzhen, 2014.
 
-		<li><span style="background-color:transparent;font-size:10pt">T.-H. Kim, <strong>Y.-M. Kang</strong>, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_THKim_Crowd.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="ICOCE2014 thkim.pdf">An Efficient Simulation of Massive Crowd with Navigation and Affordance Fields</a><span style="background-color:transparent;font-size:10pt">, ICOCE 2014, Shenzhen, 2014.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">S. Kang, S.-Y. Ok, <strong>Y.-M. Kang</strong>.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/blob/master/AA2012CCIS_SKang_MusicGeneration.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 AMG.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a><span style="background-color:transparent;font-size:10pt">, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">S.-M Song, <strong>Y.-M. Kang</strong>, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a><span style="background-color:transparent;font-size:10pt">, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">S.-M Song, <strong>Y.-M. Kang</strong>, E.-J. Lee, S.-Y. Ok.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CMSP2012 Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a><span style="background-color:transparent;font-size:10pt">, Shanghai, 7 Dec. 2012. (Published in CCIS)</span></li>
-	</ul>	
-	
-	<ul>Coauthored International Conference Papers</ul>
-	<ul>
-		<li><span style="background-color:transparent;font-size:10pt">J.-K Park, <strong>Y.-M. Kang</strong>, S.-S. Kim, H.-G. Cho.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span><a href="https://github.com/dknife/publishedPapers/raw/master/AB1997CompuGraphics_ExpressiveCharacter.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none" title="CompuGraphics97.pdf">Expressive Character Animation with Energy Constraints</a><span style="background-color:transparent;font-size:10pt">, Proc. of CompuGraphics'97, pp. 260-268, Grasp, Villamoura, Portugal, 1997.</span></li>
-	</ul>
+Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>.
+<a href="https://github.com/dknife/publishedPapers/blob/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
 
-	<h3>
-	<a id="DJournal" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>Domestric Journals</h3>
-	<ul>My 1-st Authored Domestic Journal Articles</ul>
-	<ul>	
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2016MultimediaRadar.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">대규모 레이더 신호 데이터의 실시간 분석을 위한 GPU 기반 객체 추출 기법</a>, 한국멀티미디어학회 논문지 , 19(8):1297-1309, 한국멀티미디어학회, 2016.8</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2010KCGS_MetalRendering.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">미세면 분포 함수 변형을 통한 고품질 실시간 금속 렌더링</a>, 한국게임학회 논문지, 10(6):169-178, 한국게임학회, 2010.12</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2010KCGS_DeformedAnisotropicReflection.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">이방성 반사의 변형을 통한 실시간 옷감 렌더링</a>, 한국게임학회논문지, 10(4):81-90, 한국게임학회, 2010. 8.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2010KCGS_PreceduralBumpMapping.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">절차적 범프 매핑을 이용한 직물표면의 사실적 렌더링</a>, 한국게임학회논문지, 10(3):103-120, 한국게임학회, 2010.6.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2009KCGS_AdaptiveMesh.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">실시간 종이 구김 시뮬레이션을 위한 적응적 메쉬 구조</a>, 한국게임학회논문지, 9(4):97-105, 한국게임학회, 2009.8.</span></li>
-		<li><span style="background-color:transparent;font-size:10pt">강영민, 조환규, <a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KOCON_PaperAnimation.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">실시간 환경에서의 사실적 종이 시뮬레이션</a>, 한국콘텐츠학회지, 6(1):47-53, 한국콘텐츠학회, 2008.3.</span></li>
+Sang-Min Song, <strong>Young-Min Kang</strong>, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo Lee, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
+
+### Coauthored International Conference Papers
+
+Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB1997CompuGraphics_ExpressiveCharacter.pdf">Expressive Character Animation with Energy Constraints</a>>, Proc. of CompuGraphics'97, pp. 260-268, Grasp, Villamoura, Portugal, 1997.
+
+## Domestric Journals
+
+### My 1-st Authored Domestic Journal Articles<
+
+<strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2016MultimediaRadar.pdf">대규모 레이더 신호 데이터의 실시간 분석을 위한 GPU 기반 객체 추출 기법</a>, 한국멀티미디어학회 논문지 , 19(8):1297-1309, 한국멀티미디어학회, 2016.8
+
+<strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2010KCGS_MetalRendering.pdf">미세면 분포 함수 변형을 통한 고품질 실시간 금속 렌더링</a>, 한국게임학회 논문지, 10(6):169-178, 한국게임학회, 2010.12
+
+<strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2010KCGS_DeformedAnisotropicReflection.pdf">이방성 반사의 변형을 통한 실시간 옷감 렌더링</a>, 한국게임학회논문지, 10(4):81-90, 한국게임학회, 2010. 8.
+
+
+<strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2010KCGS_PreceduralBumpMapping.pdf">절차적 범프 매핑을 이용한 직물표면의 사실적 렌더링</a>, 한국게임학회논문지, 10(3):103-120, 한국게임학회, 2010.6.
+
+
+<strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2009KCGS_AdaptiveMesh.pdf">실시간 종이 구김 시뮬레이션을 위한 적응적 메쉬 구조</a>, 한국게임학회논문지, 9(4):97-105, 한국게임학회, 2009.8.
+
+<strong>강영민</strong>, 조환규,
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KOCON_PaperAnimation.pdf">실시간 환경에서의 사실적 종이 시뮬레이션</a>, 한국콘텐츠학회지, 6(1):47-53, 한국콘텐츠학회, 2008.3.
+
 		<li><span style="background-color:transparent;font-size:10pt">강영민, 옥수열. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2007KIMICS_MobileTaskPrediction.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">모바일 사용자 작업 예측 모델 및 정확도 평가 기법</a>, 한국해양정보통신학회논문지, 11(9)):1742-1748, 한국해양정보통신학회, 2007.9.</span></li>
 		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2007KIMICS_HierarchicalSimulation.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">실시간 옷감 애니메이션과 LOD 제어를 위한 계층적 시뮬레이션</a>, 한국해양정보통신학회논문지, 11(3):479-485, 한국해양정보통신학회, 2007.3.</span></li>
 		<li><span style="background-color:transparent;font-size:10pt">강영민. <a href="https://github.com/dknife/publishedPapers/raw/master/BA2006KIMICS_ImaginaryWallForRacing.pdf" style="font-size:10pt;text-decoration:none;color:rgb(0,0,150);background-image:none">가상 벽과 충격 모델에 기반한 단순하지만 효과적인 레이싱 게임용 차량 바퀴 시뮬레이션 기법</a>, 한국해양정보통신학회논문지, 10(10):1758-1764, 한국해양정보통신학회, 2006.10.</span><span style="background-color:transparent;font-size:10pt">&nbsp;</span></li>
