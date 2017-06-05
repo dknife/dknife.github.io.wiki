@@ -1,20 +1,6 @@
   <body>
     <div class="wrapper">
-      <header>
-        <h1>Publication List of Young-Min</h1>
-        <p class="url"><a href="https://github.com/dknife/publishedPapers"> view publications on GitHub </a></p>
-	<ul>
-        <li><a href="../research.html">Up to <strong>Research</strong></a></li>
-        <li><a href="../../index.html">Up to <strong>Home</strong></a></li>
-        </ul>
-      </header>
-      <section>
-	  <strong>
-      <a href="../research.html">Research</a> |
-      <a href="../../index.html">Home</a> |
-      </strong>
-	  <br><br>
-		  
+      
 	<h3>
 	<a id="IJournal" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>International Journals</h3>
 	
