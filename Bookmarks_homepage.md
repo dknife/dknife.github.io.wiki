@@ -2,4 +2,4 @@
 
 Python
 
-[[Learning Python]](http://www.learnpython.org)
+[LearnPython.org](http://www.learnpython.org)
