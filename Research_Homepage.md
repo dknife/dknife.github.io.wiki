@@ -1,6 +1,7 @@
 [To Home](https://github.com/dknife/dknife.github.io/wiki)
 
-Up to [[Research|Research_Homepage]] 
+Jump to 
+| [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
 
 
 ## Young-Min's Research Homepage
