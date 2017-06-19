@@ -2,8 +2,10 @@
 
 Up to [[Research|Research_Homepage]] 
 
-| [[Publications|homepage_publication]] |  [[Projects|homepage_projects]] | 
 
-Young-Min's Research Homepage
+## Young-Min's Research Homepage
 
 
+| [[Publications|homepage_publication]] |
+
+| [[Projects|homepage_projects]] | 
