@@ -6,4 +6,4 @@ Python
 
 [LearnPython.org](http://www.learnpython.org)
 
-[Young-Min's Python Study page](https://github.com/dknife/PythonStudy)
+[Young-Min's Python Study page](https://github.com/dknife/PythonStudy/wiki)
