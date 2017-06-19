@@ -1,6 +1,6 @@
 
 Jump to 
-| [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
+| [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] | 
 
 # Young-Min Kang's Homepage
 
