@@ -5,7 +5,7 @@ Jump to
 
 Young-Min's lectures
 
-### 2018 Fall Lectures 
+### 2017 Fall Lectures 
 
 [Math for Game Programming]()
 
