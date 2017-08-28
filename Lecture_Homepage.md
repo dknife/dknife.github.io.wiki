@@ -7,7 +7,7 @@ Young-Min's lectures
 
 ### 2017 Fall Lectures 
 
-[Math for Game Programming]()
+[Math for Game Programming](https://github.com/dknife/GameMath2017/wiki)
 
 [3D Graphics Programming]()
 
