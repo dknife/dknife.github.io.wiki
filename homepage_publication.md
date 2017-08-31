@@ -184,7 +184,7 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 
 ## Domestic Conference
 		
-###My 1-st Authored Domestic Conference Papers
+### My 1-st Authored Domestic Conference Papers
 
 <strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2011_HarmonicOscillationForCloth.pdf">조화진동 모델을 통한 대규모 질량-스프링 시뮬레이션의 수치안정성 개선 및 병렬처리</a>, 2011년도 한국융합소프트웨어학회 추계학술발표대회 논문집, 한국융합소프트웨어학회, 2011.12.
