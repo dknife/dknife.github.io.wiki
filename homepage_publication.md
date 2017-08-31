@@ -61,6 +61,9 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 
 ### My 1st-Authored International Conference Papers
 
+<strong>Young-Min Kang</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Explicit but Stable Spring-Damper Model with Harmonic Oscillation, ICESS 2017, Japan, Jul. 2017.
+
 <strong>Young-Min Kang</strong>, Sung-Soo Kim and Gyung-Tae Nam.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf">A Parallel Approach to Object Identification in Large-scale Images, ICESS 2016, Japan, 14 Nov. 2016.
 
