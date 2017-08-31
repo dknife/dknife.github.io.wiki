@@ -134,7 +134,7 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 
 ## Domestric Journals
 
-### My 1-st Authored Domestic Journal Articles<
+### My 1-st Authored Domestic Journal Articles
 
 <strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2016MultimediaRadar.pdf">대규모 레이더 신호 데이터의 실시간 분석을 위한 GPU 기반 객체 추출 기법</a>, 한국멀티미디어학회 논문지 , 19(8):1297-1309, 한국멀티미디어학회, 2016.8
