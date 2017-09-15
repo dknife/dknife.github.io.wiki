@@ -11,7 +11,7 @@ Young-Min's lectures
 
 [3D Graphics Programming](https://github.com/dknife/Graphics2017/wiki)
 
-[Graduate School](https://github.com/dknife/Graduate2017_2/wiki)
+[Graduate School](https://github.com/dknife/Graduate2017_Autumn/wiki)
 
 ### 2017 Spring Lectures 
 
