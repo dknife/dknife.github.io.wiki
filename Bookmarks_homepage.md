@@ -8,7 +8,7 @@ Jump to
 ### Python
 
 [LearnPython.org](http://www.learnpython.org)
-
+[Numpy Manual](https://docs.scipy.org/doc/numpy-1.13.0/reference/index.html)
 [Young-Min's Python Study page](https://github.com/dknife/PythonStudy/wiki)
 
 ## Deep Learning
