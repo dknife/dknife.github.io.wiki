@@ -244,7 +244,8 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 
 ## Thesis
 
-<strong>Young-Min Kang</strong>. <a href="https://github.com/dknife/publishedPapers/raw/master/[학위논문 2003]박사학위논문.pdf">Real-time Cloth Animation with Physical Plausibility and Numerical Stability</a>, 부산대학교 이학박사 학위논문, 부산대학교, 2003.
+<strong>Young-Min Kang</strong>. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/THESIS_PHD_2003.pdf">Real-time Cloth Animation with Physical Plausibility and Numerical Stability</a>, 부산대학교, 2003.2.
 
 <strong>강영민</strong>. <a href="https://github.com/dknife/publishedPapers/raw/master/[학위논문 1999]석사학위논문.pdf">평면 뜀뛰기 모델과 에너지 제한 조건을 이용한 효율적인 인간 주행 동작 생성을 위한 제어 기법</a>, 부산대학교 이학석사 학위논문, 부산대학교, 1999.
 
