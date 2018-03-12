@@ -7,7 +7,7 @@ Young-Min's lectures
 
 ### 2018 Spring Lectures 
 
-[Java Programming](https://github.com/dknife/OOP2017Java/wiki)
+[Java Programming](https://github.com/dknife/TUGameOOP2018/wiki)
 
 [Physics-based Modeling](https://github.com/dknife/PBM2017/wiki)
 
