@@ -9,7 +9,7 @@ Young-Min's lectures
 
 [Java Programming](https://github.com/dknife/TUGameOOP2018/wiki)
 
-[Physics-based Modeling](https://github.com/dknife/PBM2017/wiki)
+[Physics-based Modeling](https://github.com/dknife/PBM2018/wiki)
 
 ### 2017 Fall Lectures 
 
