@@ -252,6 +252,7 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 ## 저역서
 
 <string>강영민</string>. 게임 개발자를 위한 수학과 OpenGL 프로그래밍, GS인터비전, 2015.5. 20. (ISBN 978-11-5576-067-3)
+
 구자영, <string>강영민</string>, 고찬, 권오봉, 김욱현, 백낙훈 譯 (E. Angel 著). OpenGL을 이용한 컴퓨터 그래픽스 5판, 사이텍미디어, 2009. 1. (ISBN 978-89-5550-181-0)
 
 <string>강영민<string>. 게임제작 기술 동향, 2003년 디지털콘텐츠 산업백서, 소프트웨어진흥원, 2004
