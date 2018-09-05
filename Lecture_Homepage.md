@@ -7,7 +7,12 @@ Young-Min's lectures
 
 ### 2018 Fall Lectures 
 
-[Graphics] https://github.com/dknife/201802_Graphics/wiki)
+[Game Math]
+
+[Graphics](https://github.com/dknife/201802_Graphics/wiki)
+
+[GPU Programming]
+
 
 ### 2018 Spring Lectures 
 
