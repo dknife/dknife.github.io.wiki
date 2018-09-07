@@ -11,7 +11,7 @@ Young-Min's lectures
 
 [Graphics](https://github.com/dknife/201802_Graphics/wiki)
 
-[GPU Programming]
+[GPU Programming](https://github.com/dknife/201802_GPUProgramming/wiki)
 
 
 ### 2018 Spring Lectures 
