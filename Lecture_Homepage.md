@@ -7,7 +7,7 @@ Young-Min's lectures
 
 ### 2018 Fall Lectures 
 
-[Game Math]
+[Game Math]()
 
 [Graphics](https://github.com/dknife/201802_Graphics/wiki)
 
