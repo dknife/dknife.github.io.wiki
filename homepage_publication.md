@@ -137,6 +137,9 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 ### My 1-st Authored Domestic Journal Articles
 
 <strong>강영민</strong>.
+<a href="">GPU를 활용한 고성능 연체 객체 시뮬레이션을 위한 조화진동 모델과 야코비 반복법 기반 수치 적분 기술</a>, 한국게임학회 논문지 , 18(5):xxx-xxx, 한국게임학회, 2018.10
+
+<strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2016MultimediaRadar.pdf">대규모 레이더 신호 데이터의 실시간 분석을 위한 GPU 기반 객체 추출 기법</a>, 한국멀티미디어학회 논문지 , 19(8):1297-1309, 한국멀티미디어학회, 2016.8
 
 <strong>강영민</strong>.
