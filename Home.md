@@ -5,7 +5,9 @@ Jump to
 
 # Young-Min Kang's Homepage
 
-<img src=http://goo.gl/FaF4Fx/generalPhoto/cigar.jpg>
+<img src=https://drive.google.com/drive/folders/1RUJYRfYGv_xqYzdL5zdy5mcgIaboHv0J/generalPhoto/cigar.jpg>
+
+
 
 <img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
 
