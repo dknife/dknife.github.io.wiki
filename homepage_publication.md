@@ -2,12 +2,7 @@
 
 Up to [[Research|Research_Homepage]] 
 
-
-<img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
-
 ## International Journal
-
-<img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
 
 ### International Journal Articles (1st Author or Corresponding Author)
 
