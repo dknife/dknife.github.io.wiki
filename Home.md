@@ -7,6 +7,8 @@ Jump to
 
 <img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
 
+<img src=https://github.com/dknife/201602_Graphics/blob/master/Images/reshape.PNG height=150>
+
 Hi, there. My name is Young-Min.
 I am a computer programmer.
 
