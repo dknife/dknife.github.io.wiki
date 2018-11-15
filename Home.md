@@ -5,6 +5,8 @@ Jump to
 
 # Young-Min Kang's Homepage
 
+<img src=http://goo.gl/FaF4Fx/generalPhoto/cigar.jpg>
+
 <img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
 
 Hi, there. My name is Young-Min.
