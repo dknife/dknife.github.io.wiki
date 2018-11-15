@@ -5,7 +5,7 @@ Jump to
 
 # Young-Min Kang's Homepage
 
-<img src="https://drive.google.com/open?id=1vx2PAurSK2zkLgvULQ91B_moVR545tL-">
+<img src="https://drive.google.com/file/d/1vx2PAurSK2zkLgvULQ91B_moVR545tL-/view">
 
 
 
