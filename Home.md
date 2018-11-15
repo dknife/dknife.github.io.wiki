@@ -5,6 +5,7 @@ Jump to
 
 # Young-Min Kang's Homepage
 
+<img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
 
 <img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
 
