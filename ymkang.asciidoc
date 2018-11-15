@@ -1,4 +1,6 @@
 # Welcome to Young-Min's Home Page
 
 
-<img src="goo.gl/FaF4Fx/generalPhoto/cigar.jpg">
+<img src=http://goo.gl/FaF4Fx/generalPhoto/cigar.jpg>
+
+<img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
