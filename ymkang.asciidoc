@@ -1,3 +1,14 @@
+Jump to 
+| [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] | 
+
+# Young-Min Kang's Homepage
+
+
+<img src=https://github.com/dknife/dknife.github.io/blob/master/images/intro.jpg width=300>
+
+Hi, there. My name is Young-Min.
+I am a computer programmer.
+
 # Welcome to Young-Min's Home Page
 
 <img src=http://goo.gl/FaF4Fx/generalPhoto/cigar.jpg>
