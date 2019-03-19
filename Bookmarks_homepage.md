@@ -5,6 +5,10 @@ Jump to
 
 ## Languages
 
+### Deep Learning Books
+
+[Dive into Deep Learning](http://d2l.ai)
+
 ### Python
 
 [LearnPython.org](http://www.learnpython.org)
