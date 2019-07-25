@@ -29,3 +29,7 @@ Jump to
 ## Temp codes
 
 [[M_codes|M_codes]]
+
+## Reinforcement Learning
+
+(https://talkingaboutme.tistory.com/entry/RL-Policy-Gradient-Algorithms)
