@@ -5,6 +5,16 @@ Jump to
 
 Young-Min's lectures
 
+### 2019 Fall Lectures 
+
+[3D Graphics]()
+
+[Game Math]()
+
+[Capstone Design]()
+
+
+
 ### 2019 Spring Lectures 
 
 [Java Programming](https://github.com/dknife/OOP2019/wiki)
