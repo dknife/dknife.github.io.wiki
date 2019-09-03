@@ -9,7 +9,7 @@ Young-Min's lectures
 
 [3D Graphics](https://github.com/dknife/2019_3D_Graphics/wiki)
 
-[Game Math]()
+[Game Math](https://github.com/dknife/2019_2_GameMath/wiki)
 
 [Capstone Design]()
 
