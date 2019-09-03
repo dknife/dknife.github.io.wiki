@@ -7,7 +7,7 @@ Young-Min's lectures
 
 ### 2019 Fall Lectures 
 
-[3D Graphics]()
+[[3D Graphics|2019_02_Graphics]]
 
 [Game Math]()
 
