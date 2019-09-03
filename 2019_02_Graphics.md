@@ -34,3 +34,8 @@
 32 bit dll (freeglut.dll) >> C:\Windows\SysWoW64
 
 64 bit dll (freeglut.dll) >> C:\Windows\System32
+
+
+### 강의 노트
+
+강의 0: 강의 소개
