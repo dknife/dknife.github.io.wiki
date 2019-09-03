@@ -38,4 +38,4 @@
 
 ### 강의 노트
 
-강의 0: 강의 소개
+강의 0: 강의 소개(https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec1_Intro.pdf)
