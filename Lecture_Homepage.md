@@ -13,6 +13,8 @@ Young-Min's lectures
 
 [Capstone Design]()
 
+[[Seminar - Graduate School|2019Graduate_Seminar]]
+
 
 
 ### 2019 Spring Lectures 
