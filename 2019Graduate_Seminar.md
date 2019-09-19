@@ -12,6 +12,26 @@
 
     > CUDA: framebuffer를 효율적으로 접근하지 못 함.
 
-    > 
+    > 해법: framebuffer를 쓰는 기존의 한계를 극복하는 방법을 찾는 것이 빠름.
+
+- 현재 완성된 상태를 데모 / 문제를 드러내는 프리젠테이션
+
+- 해법을 정리한 Research Proposal
+
+
+현기우 - 가상 카메라를 활용한 가상환경에서의 촬용 / 클라우드 서비스를 위한 가상 환경 구축 방법
+
+- 클라우드 서비스 구현 관련 연구를 시작하고 싶음
+
+
+- Research Proposal 작성 필요
+
+    > 클라우드 서비스를 활용하는 것 이상의 주제를 선정
+
+
+타이모어 - Classification and Detection / Cancer in Whole Slide Image Data
+
+- Next Class: Presentation of research topic
+
 
 ###
