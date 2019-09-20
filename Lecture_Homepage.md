@@ -11,7 +11,7 @@ Young-Min's lectures
 
 [Game Math](https://github.com/dknife/2019_2_GameMath/wiki)
 
-[Capstone Design]()
+[Capstone Design](https://github.com/dknife/2019Capstone/wiki)
 
 [[Seminar - Graduate School|2019Graduate_Seminar]]
 
