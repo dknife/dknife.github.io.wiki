@@ -38,7 +38,7 @@
 
 Cloud based LaTeX System
 
-> overleaf.com
+> http://overleaf.com
 
 Temporary E-mail account for this class
 
