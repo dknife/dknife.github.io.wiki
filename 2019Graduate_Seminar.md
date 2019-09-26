@@ -34,4 +34,18 @@
 - Next Class: Presentation of research topic
 
 
+### 연구 내용 정리 보고 양식
+
+Cloud based LaTeX System
+
+> overleaf.com
+
+Temporary E-mail account for this class
+
+> email: dseminartongmyong2019@gmail.com
+
+> password info will be given in class.
+
+
+
 ###
