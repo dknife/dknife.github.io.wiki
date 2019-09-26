@@ -34,7 +34,7 @@
 - Next Class: Presentation of research topic
 
 
-### 연구 내용 정리 보고 양식
+### 연구 내용 정리 보고 양식 (Template for reporting your research)
 
 Cloud based LaTeX System
 
