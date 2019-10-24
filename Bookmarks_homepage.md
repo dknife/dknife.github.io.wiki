@@ -5,6 +5,10 @@ Jump to
 
 ## Languages
 
+### Graphics
+
+[Python and Graphics for Scientific Visualization](https://www.labri.fr/perso/nrougier/python-opengl/#built-in-variables)
+
 ### Deep Learning Books
 
 [Dive into Deep Learning](http://d2l.ai)
