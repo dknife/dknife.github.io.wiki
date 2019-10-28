@@ -7,6 +7,8 @@ Young-Min's lectures
 
 ### 2019 Fall Lectures 
 
+[교육과정 개편을 위한 재학생 설문조사](https://forms.gle/aD5cQGXsF32sWtte6)
+
 [3D Graphics](https://github.com/dknife/2019_3D_Graphics/wiki)
 
 [Game Math](https://github.com/dknife/2019_2_GameMath/wiki)
