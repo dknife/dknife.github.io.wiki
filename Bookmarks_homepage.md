@@ -3,6 +3,9 @@
 Jump to 
 | [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
 
+
+[교육과정 개편을 위한 졸업생 설문조사](https://forms.gle/6Rxsd2dGBUZB1Msi8)
+
 ## Languages
 
 ### Graphics
