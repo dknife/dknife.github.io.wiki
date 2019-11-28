@@ -13,3 +13,5 @@
 [LAB 6 시계열 데이터](https://colab.research.google.com/drive/12ajGwWpQGv9RNrs2HSY7bRTTvIkW-9GI)
 
 [LAB 7 데이터 분석](https://colab.research.google.com/drive/1m80qDjOe8mXR8TSjP9aeAG8QowcftKyS)
+
+[LAB 8 Kaggle 데이터 분석](https://colab.research.google.com/drive/1p3u3-7OixN98YiVBB-v0_X0ky0PUzaVS#scrollTo=y6JoQ15boYJG)
