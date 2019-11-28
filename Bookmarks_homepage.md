@@ -4,6 +4,9 @@ Jump to
 | [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
 
 
+## 특강 임시
+
+[[Pandas 강의 - 창원대학교 11월 29일|Pandas20191129_CWNU]]
 
 ## Languages
 
