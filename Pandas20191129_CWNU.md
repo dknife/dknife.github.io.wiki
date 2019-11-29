@@ -1,6 +1,6 @@
 ## Pandas 강의 - 2019년 11월 29일 창원대학교
 
-[강의노트](https://drive.google.com/drive/folders/1lAvjLbe3hACwJ3sclR58oGLL4sz9b2zc)
+[강의노트](https://drive.google.com/file/d/14XuT92RyidXJfSuYD1P0ViUdqhvLplrC/view?usp=sharing)
 
 [LAB 1 기본 자료구조](https://colab.research.google.com/drive/1zqCciyT0hMk_rZlTpOtrXSvpPjljB3Qw)
 
