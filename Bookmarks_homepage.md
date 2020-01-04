@@ -58,3 +58,7 @@ theniunproject.com
 ## Reinforcement Learning
 
 (https://talkingaboutme.tistory.com/entry/RL-Policy-Gradient-Algorithms)
+
+## 중국 국가 혁신 자료
+
+[国家形象创新与融合](https://cread.jd.com/read/startRead.action?bookId=30407288&readType=1)
