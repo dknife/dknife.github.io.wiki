@@ -53,6 +53,8 @@ theniunproject.com
 
 ## Temp codes
 
+[[MineSweeper|MineSweeper]]
+
 [[M_codes|M_codes]]
 
 ## Reinforcement Learning
