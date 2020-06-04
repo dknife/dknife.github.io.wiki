@@ -1,7 +1,8 @@
 ``` java
 package minesweep;
 //////////////////////////////////////////////////
-// 게임 플레이 완성
+// 동명대학교 게임공학과
+// 객체지향 프로그래밍 실습
 import javax.swing.*;
 import javax.swing.border.*;
 import javax.swing.event.*;
