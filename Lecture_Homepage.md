@@ -5,6 +5,12 @@ Jump to
 
 Young-Min's lectures
 
+### 2020 Spring Lectures
+
+[All Lectures are on-line](https://ecampus.tu.ac.kr)
+
+[Capstone Design](https://drive.google.com/drive/folders/19xQMeHqelZIOVeSCo9ZyDH1wuo8cKOC4?usp=sharing)
+
 ### 2019 Fall Lectures 
 
 [3D Graphics](https://github.com/dknife/2019_3D_Graphics/wiki)
