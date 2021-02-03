@@ -1,5 +1,7 @@
 [To Home](https://github.com/dknife/dknife.github.io/wiki)
 
+2021 Graphics Text Book: http://math.hws.edu/graphicsbook/
+
 Jump to 
 | [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
 
