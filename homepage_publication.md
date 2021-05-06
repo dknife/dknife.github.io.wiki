@@ -126,8 +126,6 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 
 ## Domestric Journals
 
-### My 1-st Authored Domestic Journal Articles
-
 <strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2018KCGS.pdf">GPU를 활용한 고성능 연체 객체 시뮬레이션을 위한 조화진동 모델과 야코비 반복법 기반 수치 적분 기술</a>, 한국게임학회 논문지 , 18(5):123-132, 한국게임학회, 2018.10
 
@@ -176,9 +174,7 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA1998KCGS-HoppingModel.pdf">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국컴퓨터그래픽스학회 논문지, 4(2):1-13, 한국컴퓨터 그래픽스학회, 1998.12.
 
 ## Domestic Conference
-		
-### My 1-st Authored Domestic Conference Papers
-
+	
 <strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2011_HarmonicOscillationForCloth.pdf">조화진동 모델을 통한 대규모 질량-스프링 시뮬레이션의 수치안정성 개선 및 병렬처리</a>, 2011년도 한국융합소프트웨어학회 추계학술발표대회 논문집, 한국융합소프트웨어학회, 2011.12.
 
