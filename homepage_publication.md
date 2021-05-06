@@ -240,6 +240,8 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 
 ## 저역서
 
+<string>강영민</strong>, 박동규, 김성수, 으뜸 머신러닝, 생능출판사, 2021. 07 (예정)
+
 천인국, 박동규, <string>강영민</string>. 따라하며 배우는 파이썬과 데이터 과학, 생능출판사, 2021. 2.
 
 박동규, <string>강영민</string>. 으뜸 파이썬, 생능출판사, 2020. 12.
