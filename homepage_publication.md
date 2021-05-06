@@ -4,7 +4,6 @@ Up to [[Research|Research_Homepage]]
 
 ## International Journal
 
-### International Journal Articles (1st Author or Corresponding Author)
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim, Gyeong-Tae Nam.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf">GPU-based object identification in large-scale images for real-time radar signal analysis</a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
@@ -16,8 +15,22 @@ Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 <strong>Young-Min Kang</strong>, Do-Hoon Lee, Hwan-Gue Cho.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2014MultimedToolsAppl_IridescentSurface.pdf">Multipeak aniostropic microfacet model for iridescent surfaces</a>, Multimedia Tools and Applications, 74(16):6229-6242, Springer, August 2015. (Online pub. June 2014.)
 
+Sang-Min Song, <strong>Young-Min Kang</strong>, Kang-Hyuk Lee, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2014IJSEIA_TreeAnimation.pdf">GPU-driven Parallel Processing for Realtime Creation of Tree Animation</a>, International Journal of Software Engineering and Its Applications, 8(6):183-194, June 2014.
+
 <strong>Young-Min Kang</strong> and Chang-Sik Cho.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CAVW_PhotorealisticCloth.pdf">Photorealistic Cloth in Realtime Applications</a>, Computer Animation and Virtual Worlds, DOI:10.1002/cav.1456, 2012.
+
+
+Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, Communications in Computer and Information Science, vol. 346. pp. 436-443, Springer, 2012.
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Soo-Youl Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a>, Communications in Computer and Information Science, vol. 346. pp. 483-490, Springer, 2012.
+
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 475-482, Springer, 2012.
 
 
 <strong>Young-Min Kang</strong>, Hwan-Gue Cho and Sung-Soo Kim.
@@ -36,21 +49,7 @@ Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 <strong>Young-Min Kang</strong>, Hwan-Gue Cho, Ee-Taek Lee.</span>
 <a href="https://github.com/dknife/publishedPapers/blob/master/AA1999JVCA_PlanarHopper.pdf">An Efficient Control over Human Running Animation with Extension of Planar Hopper Model</a>, Journal of Visualization and Computer Animation, 10(4):215-224, John Wiley, Nov. 1999.
 
-### International Journal Articles of My Students
 
-Sang-Min Song, <strong>Young-Min Kang</strong>, Kang-Hyuk Lee, Soo-Yol Ok.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2014IJSEIA_TreeAnimation.pdf">GPU-driven Parallel Processing for Realtime Creation of Tree Animation</a>, International Journal of Software Engineering and Its Applications, 8(6):183-194, June 2014.
-
-
-Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, Communications in Computer and Information Science, vol. 346. pp. 436-443, Springer, 2012.
-
-Sang-Min Song, <strong>Young-Min Kang</strong>, Soo-Youl Ok.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a>, Communications in Computer and Information Science, vol. 346. pp. 483-490, Springer, 2012.
-
-
-Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a><span style="background-color:transparent;font-size:10pt">, Communications in Computer and Information Science, vol. 346. pp. 475-482, Springer, 2012.
 
 <a id="IConf" class="anchor" href="#contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>
 
