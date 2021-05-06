@@ -57,16 +57,32 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 
 ## International Conferences
 
-### My 1st-Authored International Conference Papers
-
 <strong>Young-Min Kang</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Explicit but Stable Spring-Damper Model with Harmonic Oscillation, ICESS 2017, Japan, Jul. 2017.
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim and Gyung-Tae Nam.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf">A Parallel Approach to Object Identification in Large-scale Images, ICESS 2016, Japan, 14 Nov. 2016.
 
+Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2015ICITCS_BCSCX.pdf">Bidirectional Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICITCS 2015, Kuala Lumpur, 2015.
+
+Semin Kang, Sung-Soo Kim, <strong>Young-Min Kang</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_SKang_BCSCX.pdf">An Improved Sequential Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICOCE 2014, Shenzhen, 2014.
+
+Tae-Hyeong Kim, <strong>Young-Min Kang</strong>, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_THKim_Crowd.pdf">An Efficient Simulation of Massive Crowd with Navigation and Affordance Fields</a>, ICOCE 2014, Shenzhen, 2014.
+
 <strong>Young-Min Kang</strong> and Chang-Sik Cho.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2012CASA_PhotorealisticCloth.pdf">Photorealistic Cloth in Realtime Applications</a>, CASA 2012, Singapore, 9 May 2012. (Published in Computer Animation and Virtual Worlds)
+
+Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>.
+<a href="https://github.com/dknife/publishedPapers/blob/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
+
+Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo Lee, Soo-Yol Ok.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
 
 <strong>Young-Min Kang</strong>, Hwan-Gue Cho and Sung-Soo Kim.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2011WSCG_ScratchedMetal.pdf">Plausible and Realtime Rendering of Scratched Metal by Deforming MDF of Normal Mapped Anisotropic Surface</a>, WSCG 2011, Plzen, Czech, 31 Jan. 2011. (Selected as a WSCG Journal Paper)
@@ -105,28 +121,6 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 <strong>Young-Min Kang</strong>, Sun-Jin Park, Hwan-Gue Cho, Ee-Taek Lee.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB1998PG_HumanRunning.pdf">An Efficient Control over Human Running Animation with Extension of Planar Hopper Model</a>, Pacific Graphics 98, pp. 169-176, IEEE, Singapore, 1998. (Selected for JVCA)
 
-### International Conference Papers of My Students
-
-Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AB2015ICITCS_BCSCX.pdf">Bidirectional Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICITCS 2015, Kuala Lumpur, 2015.
-
-Semin Kang, Sung-Soo Kim, <strong>Young-Min Kang</strong>.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_SKang_BCSCX.pdf">An Improved Sequential Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICOCE 2014, Shenzhen, 2014.
-
-Tae-Hyeong Kim, <strong>Young-Min Kang</strong>, Soo-Yol Ok.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AB2014ICOCE_THKim_Crowd.pdf">An Efficient Simulation of Massive Crowd with Navigation and Affordance Fields</a>, ICOCE 2014, Shenzhen, 2014.
-
-Semin Kang, Soo-Yol Ok, <strong>Young-Min Kang</strong>.
-<a href="https://github.com/dknife/publishedPapers/blob/master/AA2012CCIS_SKang_MusicGeneration.pdf">Automatic Music Generation and Machine Learning Based Evaluation</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
-
-Sang-Min Song, <strong>Young-Min Kang</strong>, Soo-Yol Ok.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_Water.pdf">An Efficient and Stable Water Surface Animation for Interactive Applications</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
-
-Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo Lee, Soo-Yol Ok.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AA2012CCIS_Song_ShapeMatching_Tree.pdf">Tree Animation Based on Hierarchical Shape Matching</a>, CMSP 2012, Shanghai, 7 Dec. 2012. (Published in CCIS)
-
-### Coauthored International Conference Papers
-
 Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB1997CompuGraphics_ExpressiveCharacter.pdf">Expressive Character Animation with Energy Constraints</a>>, Proc. of CompuGraphics'97, pp. 260-268, Grasp, Villamoura, Portugal, 1997.
 
@@ -154,6 +148,9 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2009KCGS_AdaptiveMesh.pdf">실시간 종이 구김 시뮬레이션을 위한 적응적 메쉬 구조</a>, 한국게임학회논문지, 9(4):97-105, 한국게임학회, 2009.8.
 
+옥수열, <strong>강영민</strong>.
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KIMICS_AnimationGenerator.pdf"> 게임 캐릭터를 위한 자동동작생성기의 개발과 응용</a>, 한국해양정보통신학회논문지, 12(8):1363-1369, 한국해양정보통신학회, 2008.8.
+
 <strong>강영민</strong>, 조환규,
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KOCON_PaperAnimation.pdf">실시간 환경에서의 사실적 종이 시뮬레이션</a>, 한국콘텐츠학회지, 6(1):47-53, 한국콘텐츠학회, 2008.3.
 
@@ -169,19 +166,14 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <strong>강영민</stront>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2005KIMICS_ParallelClothSimulation.pdf">안정적이고 병렬화가 용이한 옷감 애니메이션 기법</a>, 한국해양정보통신학회논문지, 9(5):995-1001, 한국해양정보통신학회, 2005.8.
 
+황원택, <strong>강영민</strong>,
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2004KCGS_NoiseTexture.pdf">게임환경에서 동작하는 실시간 불 애니메이션을 위한 잡음 기반 텍스쳐 생성 기법</a>, 한국컴퓨터게임학회논문지, 1(4):36-44, 한국컴퓨터게임학회, 2004.6.
+
 <strong>강영민</strong>, 조환규, 박찬종. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA1999KCGS_StableCloth.pdf">비정형 물체의 실시간 애니메이션을 위한 안정적 질량-스프링 모델</a>, 한국컴퓨터그래픽스학회논문지, 5(1):27-33, 한국컴퓨터 그래픽스학회, 1999.6.
 
 <strong>강영민</strong>, 박선진, 조환규. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA1998KCGS-HoppingModel.pdf">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국컴퓨터그래픽스학회 논문지, 4(2):1-13, 한국컴퓨터 그래픽스학회, 1998.12.
-
-###Coauthored Domestic Journal Articles
-
-옥수열, <strong>강영민</strong>.
-<a href="https://github.com/dknife/publishedPapers/raw/master/BA2008KIMICS_AnimationGenerator.pdf"> 게임 캐릭터를 위한 자동동작생성기의 개발과 응용</a>, 한국해양정보통신학회논문지, 12(8):1363-1369, 한국해양정보통신학회, 2008.8.
-
-황원택, <strong>강영민</strong>,
-<a href="https://github.com/dknife/publishedPapers/raw/master/BA2004KCGS_NoiseTexture.pdf">게임환경에서 동작하는 실시간 불 애니메이션을 위한 잡음 기반 텍스쳐 생성 기법</a>, 한국컴퓨터게임학회논문지, 1(4):36-44, 한국컴퓨터게임학회, 2004.6.
 
 ## Domestic Conference
 		
@@ -193,22 +185,40 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <strong>강영민</strong>, 조창식. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_CrowdForming.pdf">무리 이동 개체의 군집 형태 제어 기법</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29.
 
+강세민, <strong>강영민</strong>, 조창식. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_SKang_Agents.pdf">집단 행동 제어를 위한 가이드 에이전트 모델</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29. (우수논문상)
+
 <strong>강영민</strong>, 김성수, 남승우. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2009KCGS_ClothRendering.pdf">직조 기반 비등방 반사를 이용한 의류 렌더링</a>, 2009년 한국게임학회 추계학술대회 논문집, 한국게임학회, 2009.10.
 
 <strong>강영민</strong>, 강정훈, 김성수. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2009Graphics_ClothRendering.pdf">의류객체의 사실적인 렌더링 기법</a>, 한국컴퓨터그래픽스학회 추계학술대회 논문집 2009, pp. 15-16, 한국컴퓨터그래픽스학회, 2009.10.
 
+
+강정훈, 전주희, <strong>강영민</strong>, 옥수열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricAnimation.pdf">고수준 매개 변수를 이용한 자동 동작 생성 도구 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):395-398, 한국멀티미디어학회, 2007. 11.
+
+옥수열, <strong>강영민</strong>, 이응주. 추영열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricCharacterGait.pdf">계층적 매개함수를 이용한 캐릭터 보행 동작 자동 생성</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):64-67, 한국멀티미디어학회, 2007.11 (우수논문상)
+
+송지훈, 박창준, <strong>강영민</strong>, 옥수열. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_GameWithGaitEngine.pdf">자동 동작 생성 엔진을 이용한 게임 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):399-402, 한국멀티미디어학회, 2007.11.
+
 <strong>강영민</strong>, 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2006KOCON_MobileInterface.pdf">효율적인 모바일 서비스를 위한 적응적 사용자 인터페이스 기술</a>, 2006 한국콘텐츠학회추계종합학술대회논문집, 4(2):25-28, 한국콘텐츠학회, 2006, 11.
 
 
+장철진, <strong>강영민</strong>, 정태락, 조환규, 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2004KISS_MedicalImaging.pdf">의료영상 정보표현 및 분석을 위한 컴포넌트웨어 개발</a>, 한국정보과학회 학술발표 논문집, pp.286-288, 한국정보과학회, 2004. 4.
+
 <strong>강영민</strong>, 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2003_ClothCollision.pdf">효율적인 옷감 애니메이션 및 충돌 처리 기법</a>, 2003년도 컴퓨터소사이어티 추계학술대회논문집, 26(2):125-128, 대한전자공학회, 2003.11. (우수논문발표상)
 
-
 <strong>강영민</strong>, 조환규. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB2003KISS_RealtimeCloth.pdf">실시간 환경에서의 사실적인 옷감 애니메이션</a>, 한국정보학회 춘계 학술발표논문집(B), pp.166-168, 한국정보과학회, 2003.4.
+
+황미녕, <strong>강영민</strong>, 조환규. 
+<a href="https://github.com/dknife/publishedPapers/raw/master/BB2000KISS_SequenceSimilarity.pdf">서열정보의 유사성 검사를 위한 가시화 도구</a>, 한국정보과학회 학술발표논문집, 27(2):27-33, 한국정보과학회, 2000.10.
 
 <strong>강영민</strong>, 배경수, 조환규, 박찬종. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB1999KCGS_stableCloth.pdf">안정적인 질량-스프링 모델을 이용한 빠르고 사실적인 옷감 애니메이션</a>, 한국 컴퓨터 그래픽스 학회 학술대회 논문집, pp. 50-57, 한국컴퓨터 그래픽스학회, 1999.8. (우수논문상)
@@ -216,28 +226,6 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <strong>강영민</strong>, 박선진, 조환규. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB1998KCGS_hopperModel.pdf">한 발 뜀뛰기 모델을 이용한 사실적인 달리기 애니메이션</a>, 한국 컴퓨터 그래픽스 학회 학술대회 논문집, pp. 148-162, 한국컴퓨터 그래픽스학회, 1998.8.
 
-
-### Domestic Conference Papers of My Students
-
-강세민, <strong>강영민</strong>, 조창식. 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2011KCGS_SKang_Agents.pdf">집단 행동 제어를 위한 가이드 에이전트 모델</a>, 2011년 추계 한국게임학회 학술발표대회 논문집, 한국게임학회, 2011.11.29. (우수논문상)
-
-강정훈, 전주희, <strong>강영민</strong>, 옥수열. 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricAnimation.pdf">고수준 매개 변수를 이용한 자동 동작 생성 도구 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):395-398, 한국멀티미디어학회, 2007. 11.
-
-송지훈, 박창준, <strong>강영민</strong>, 옥수열. 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_GameWithGaitEngine.pdf">자동 동작 생성 엔진을 이용한 게임 개발</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):399-402, 한국멀티미디어학회, 2007.11.
-
-### Coauthored Domestic Conference Papers
-
-옥수열, <strong>강영민</strong>, 이응주. 추영열. 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2007Multi_ParametricCharacterGait.pdf">계층적 매개함수를 이용한 캐릭터 보행 동작 자동 생성</a>, 2007 한국멀티미디어학회 추계학술발표대회논문집, 10(2):64-67, 한국멀티미디어학회, 2007.11 (우수논문상)
-
-황미녕, <strong>강영민</strong>, 조환규. 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2000KISS_SequenceSimilarity.pdf">서열정보의 유사성 검사를 위한 가시화 도구</a>, 한국정보과학회 학술발표논문집, 27(2):27-33, 한국정보과학회, 2000.10.
-
-장철진, <strong>강영민</strong>, 정태락, 조환규, 
-<a href="https://github.com/dknife/publishedPapers/raw/master/BB2004KISS_MedicalImaging.pdf">의료영상 정보표현 및 분석을 위한 컴포넌트웨어 개발</a>, 한국정보과학회 학술발표 논문집, pp.286-288, 한국정보과학회, 2004. 4.
 
 박재권, <strong>강영민</strong>, 김성수, 조환규. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BB1997KISS_EnergyConstraints.pdf">에너지 제한조건을 이용한 캐릭터 애니메이션 기법</a>. 한국정보과학회 학술대회 논문집, 24(2):587-590, 1997.
