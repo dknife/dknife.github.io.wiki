@@ -163,7 +163,7 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 <strong>강영민</strong>. 
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2006KIMICS_ImaginaryWallForRacing.pdf">가상 벽과 충격 모델에 기반한 단순하지만 효과적인 레이싱 게임용 차량 바퀴 시뮬레이션 기법</a>, 한국해양정보통신학회논문지, 10(10):1758-1764, 한국해양정보통신학회, 2006.10.
 
-<strong>강영민</stront>.
+<strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2005KIMICS_ParallelClothSimulation.pdf">안정적이고 병렬화가 용이한 옷감 애니메이션 기법</a>, 한국해양정보통신학회논문지, 9(5):995-1001, 한국해양정보통신학회, 2005.8.
 
 황원택, <strong>강영민</strong>,
