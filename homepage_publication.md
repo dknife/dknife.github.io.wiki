@@ -5,7 +5,7 @@ Up to [[Research|Research_Homepage]]
 ## International Journal
 
 Sung-Soo Kim, Young-Kuk Kim, <strong>Young-Min Kang</strong>.
-AORM: Fast Incremental Arbitrary-Order Reachability Matrix Computation for Massive Graphs, IEEE Access, To Appear, 2021.
+<a href=https://ieeexplore.ieee.org/document/9424548>AORM: Fast Incremental Arbitrary-Order Reachability Matrix Computation for Massive Graphs</a>, IEEE Access, vol. 9, pp. 69539-69558, 2021, doi: 10.1109/ACCESS.2021.3077888. 
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim, Gyeong-Tae Nam.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AA2016IJNCAA.pdf">GPU-based object identification in large-scale images for real-time radar signal analysis</a>, Int'l Journal of New Computer Architecture and their Applications, 6(4):140-149, SDIWC, Dec., 2016.
