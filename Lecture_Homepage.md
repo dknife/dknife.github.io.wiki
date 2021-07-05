@@ -11,6 +11,8 @@ Young-Min's lectures
 
 [3D Computer Graphics]()
 
+### 2020 Fall ~ 2021 Spring: Sabbatical Year
+
 ### 2020 Spring Lectures
 
 [All Lectures are on-line](https://ecampus.tu.ac.kr)
