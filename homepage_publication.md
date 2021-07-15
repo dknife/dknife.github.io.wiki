@@ -244,7 +244,8 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 * (따라하며 배우는) 파이썬과 데이터 과학, 천인국, 박동규, 강영민, 생능출판사 (2020) [[YES24]](http://www.yes24.com/Product/Goods/96555988), [[인터파크]](http://book.interpark.com/product/BookDisplay.do?_method=detail&sc.shopNo=0000400000&sc.prdNo=345271510&sc.saNo=003002001&bid1=search&bid2=product&bid3=title&bid4=001), [[교보문고]](http://www.kyobobook.co.kr/product/detailViewKor.laf?ejkGb=KOR&mallGb=KOR&barcode=9788970504773&orderClick=LEa&Kc=) 
 
 
-*  게임 개발자를 위한 수학과 OpenGL 프로그래밍,강영민. GS인터비전, 2015.5. 20. (ISBN 978-11-5576-067-3)
+*  게임 개발자를 위한 수학과 OpenGL 프로그래밍,강영민. GS인터비전, 2015.5. 20. (ISBN 978-11-5576-067-3) [[YES24]](http://www.yes24.com/Product/Goods/17878257), [[인터파크]](http://book.interpark.com/product/BookDisplay.do?_method=detail&sc.saNo=001&sc.prdNo=239106833&saNo=008002003001&product2020=true), [[교보문고]](http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&ejkGb=KOR&barcode=9791155760673)
+
 
 * OpenGL을 이용한 컴퓨터 그래픽스 5판, 구자영, <string>강영민</string>, 고찬, 권오봉, 김욱현, 백낙훈 譯 (E. Angel 著).  사이텍미디어, 2009. 1. (ISBN 978-89-5550-181-0)
 
