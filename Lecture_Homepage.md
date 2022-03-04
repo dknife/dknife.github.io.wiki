@@ -10,7 +10,7 @@ Young-Min's lectures
 
 ### 2022 Spring Lecture
 
-[Machine Learning](https://github.com/dknife/ML)
+[Machine Learning](https://github.com/dknife/2022MLClass)
 
 ### 2021 Fall Lecture
 
