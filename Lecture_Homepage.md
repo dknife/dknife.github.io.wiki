@@ -5,6 +5,8 @@
 Jump to 
 | [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
 
+[[참고: Visual Studio Code에서 C++ 사용하기|CPP_With_VSCode]]
+
 Young-Min's lectures
 
 ### 2022 Fall Lecture
