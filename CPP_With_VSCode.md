@@ -76,7 +76,7 @@ PATH에 gcc가 놓인 경로를 추가한다.
 
 아래와 같이 프로젝트 폴더를 하나 만들고 Code를 실행해 보자. 
 
-'''
+
 D:\CPP_proj>mkdir NewProj
 
 D:\CPP_proj>cd NewProj
@@ -84,7 +84,7 @@ D:\CPP_proj>cd NewProj
 D:\CPP_proj\NewProj>code .
 
 D:\CPP_proj\NewProj>
-'''
+
 
 <img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode6.PNG" height=300px>
 
