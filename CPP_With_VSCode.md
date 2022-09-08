@@ -29,9 +29,11 @@ https://github.com/msys2/msys2-installer/releases/download/2022-06-03/msys2-x86_
 
 MSYS2는 MS 윈도를 위한 소프트웨어 배포 도구이다.
 
-<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode3.PNG" height=300px>
+
 
 실행하면 다음과 같은 창이 뜬다. 
+
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode3.PNG" height=300px>
 
 
 설치가 되고 나면 MINGW64 환경을 위한 터미널이 준비될 것이다. 여기에 mingw-64 gcc 컴파일러를 설치한다. 
@@ -63,10 +65,12 @@ $ gcc --version
 
 gcc를 설치하고 나면 C:\msys64\mingw64\bin의 위치에 컴파일러가 존재한다. 이 경로가 시스템 환경 변수에 지정되어 있어야 어디서든 컴파일러를 불러 사용할 수 있다. 설정에서 시스템 환경 변수 혹은 개인 환경 변수를 편집한다.
 
-
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode4.PNG" height=300px>
 
 PATH에 gcc가 놓인 경로를 추가한다.
 
+
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode5.PNG" height=300px>
 
 ### 4. 프로그래밍 시작하기
 
@@ -82,24 +86,26 @@ D:\CPP_proj\NewProj>code .
 D:\CPP_proj\NewProj>
 '''
 
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode6.PNG" height=300px>
 
 여기에서 파일을 추가하고 실행해 보자.
 
-
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode7.PNG" height=300px>
 
 
 이제 코딩을 하자.
 
 
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode8.PNG" height=300px>
+
 
 실행은 Terminal -> Run Build Task를 통해 실행 파일을 만들어서 한다.
 
-
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode9.PNG" height=300px>
 
 터미널 창에 다음과 같은 메시지가 나타나면 성공이다.
 
- 
-터미널 창에 다음과 같은 메시지가 나타나면 성공이다.
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode11.PNG" height=300px>
 
  
 
