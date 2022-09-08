@@ -1,6 +1,6 @@
-Visual Studio Code에서 C++ 프로그래밍하기
+##Visual Studio Code에서 C++ 프로그래밍하기
 
-1. CPP 파일을 편집할 수 있는 익스텐션 설치
+### 1. CPP 파일을 편집할 수 있는 익스텐션 설치
 
 Code에 몇 가지 Extension을 설치해야 한다. 우선 Microsoft C/C++ extension을 설치한다. 
 
@@ -15,7 +15,7 @@ Code에 몇 가지 Extension을 설치해야 한다. 우선 Microsoft C/C++ exte
 
 
 
-2. CPP 컴파일러 설치
+### 2. CPP 컴파일러 설치
 
 앞에서 설치한 익스텐션은 코드의 편집만을 지원하고 CPP 파일을 컴파일하는 것은 아니다. 컴파일러는 별도로 설치해야 하며, 설치가 되어 있다면 g++ --version, clang —version 등을 통해 설치된 컴파일러를 확인할 수 있다. 설치가 되지 않았다면 새로 설치해야 한다.
 
@@ -56,7 +56,7 @@ $ gcc --version
 을 입력해서 동작하는지 확인하면 된다.
 
 
-3. 환경 변수 설정
+### 3. 환경 변수 설정
 
 gcc를 설치하고 나면 C:\msys64\mingw64\bin의 위치에 컴파일러가 존재한다. 이 경로가 시스템 환경 변수에 지정되어 있어야 어디서든 컴파일러를 불러 사용할 수 있다. 설정에서 시스템 환경 변수 혹은 개인 환경 변수를 편집한다.
 
@@ -65,10 +65,11 @@ gcc를 설치하고 나면 C:\msys64\mingw64\bin의 위치에 컴파일러가 �
 PATH에 gcc가 놓인 경로를 추가한다.
 
 
-3. 프로그래밍 시작하기
+### 4. 프로그래밍 시작하기
 
 아래와 같이 프로젝트 폴더를 하나 만들고 Code를 실행해 보자. 
 
+'''
 D:\CPP_proj>mkdir NewProj
 
 D:\CPP_proj>cd NewProj
@@ -76,7 +77,7 @@ D:\CPP_proj>cd NewProj
 D:\CPP_proj\NewProj>code .
 
 D:\CPP_proj\NewProj>
-
+'''
 
 
 여기에서 파일을 추가하고 실행해 보자.
