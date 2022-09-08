@@ -111,3 +111,4 @@ D:\CPP_proj\NewProj>
 
 이제 다음과 같이 실행해 보자.
 
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode12.PNG" height=300px>
