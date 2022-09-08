@@ -1,4 +1,4 @@
-##Visual Studio Code에서 C++ 프로그래밍하기
+## Visual Studio Code에서 C++ 프로그래밍하기
 
 ### 1. CPP 파일을 편집할 수 있는 익스텐션 설치
 
