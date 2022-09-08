@@ -14,6 +14,7 @@ Code에 몇 가지 Extension을 설치해야 한다. 우선 Microsoft C/C++ exte
 
 이 설치가 완료되면 *.cpp 파일을 열었을 때, 구문 하일라이팅이 되는 것을 확인할 수 있다. 
 
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode2.PNG" height=300px>
 
 
 ### 2. CPP 컴파일러 설치
@@ -28,6 +29,7 @@ https://github.com/msys2/msys2-installer/releases/download/2022-06-03/msys2-x86_
 
 MSYS2는 MS 윈도를 위한 소프트웨어 배포 도구이다.
 
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode3.PNG" height=300px>
 
 실행하면 다음과 같은 창이 뜬다. 
 
