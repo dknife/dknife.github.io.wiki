@@ -4,7 +4,7 @@
 
 Code에 몇 가지 Extension을 설치해야 한다. 우선 Microsoft C/C++ extension을 설치한다. 
 
-[<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode1.PNG" height=150px>]
+<img src="https://github.com/dknife/dknife.github.io/blob/master/images/cppVSCode1.PNG" height=300px>
 
 
 설치 방법은 다음과 같다. 
