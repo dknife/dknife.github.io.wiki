@@ -127,7 +127,7 @@ Jae-Kwon Park, <strong>Young-Min Kang</strong>, Sung-Soo Kim, Hwan-Gue Cho.
 ## Domestric Journals
 
 노승희, 강은영, 박동규, <strong>강영민</strong>.
-<a href="">객체 탐지 기법과 기계학습 라이브러리를 활용한 단감 등급 선별 알고리즘</a>, 멀티미디어학회논문지, 25(6):769-782, 2022. 6
+<a href="https://github.com/dknife/publishedPapers/raw/master/BA2022JournalMultimedia_01%20(6-2022-071).pdf">객체 탐지 기법과 기계학습 라이브러리를 활용한 단감 등급 선별 알고리즘</a>, 멀티미디어학회논문지, 25(6):769-782, 2022. 6
 
 <strong>강영민</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/BA2018KCGS.pdf">GPU를 활용한 고성능 연체 객체 시뮬레이션을 위한 조화진동 모델과 야코비 반복법 기반 수치 적분 기술</a>, 한국게임학회 논문지 , 18(5):123-132, 한국게임학회, 2018.10
