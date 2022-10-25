@@ -57,6 +57,9 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 
 ## International Conferences
 
+Sung-Soo Kim, <strong>Young-Min Kang</strong>, and Young-Kuk Kim.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Sparsity-Aware Reachability Computation for Massive Graphs, Prod. of 2022 IEEE International Conference on Big Data and Smart Computing (BigComp 2022), pp. 157-160, Daegu, Korea, Jan. 2022.
+
 <strong>Young-Min Kang</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Explicit but Stable Spring-Damper Model with Harmonic Oscillation, ICESS 2017, Japan, Jul. 2017.
 
