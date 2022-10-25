@@ -58,13 +58,14 @@ Sang-Min Song, <strong>Young-Min Kang</strong>, Eung-Joo. Lee, Soo-Youl Ok.
 ## International Conferences
 
 Sung-Soo Kim, <strong>Young-Min Kang</strong>, and Young-Kuk Kim.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Sparsity-Aware Reachability Computation for Massive Graphs, Prod. of 2022 IEEE International Conference on Big Data and Smart Computing (BigComp 2022), pp. 157-160, Daegu, Korea, Jan. 2022.
+<a href="https://github.com/dknife/publishedPapers/blob/master/AB2022BigComp_Sparsity.pdf">Sparsity-Aware Reachability Computation for Massive Graphs</a>, Prod. of 2022 IEEE International Conference on Big Data and Smart Computing (BigComp 2022), pp. 157-160, Daegu, Korea, Jan. 2022.
+
 
 <strong>Young-Min Kang</strong>.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Explicit but Stable Spring-Damper Model with Harmonic Oscillation, ICESS 2017, Japan, Jul. 2017.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2017ICESS.pdf">Explicit but Stable Spring-Damper Model with Harmonic Oscillation</a>, ICESS 2017, Japan, Jul. 2017.
 
 <strong>Young-Min Kang</strong>, Sung-Soo Kim and Gyung-Tae Nam.
-<a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf">A Parallel Approach to Object Identification in Large-scale Images, ICESS 2016, Japan, 14 Nov. 2016.
+<a href="https://github.com/dknife/publishedPapers/raw/master/AB2016ICESS.pdf">A Parallel Approach to Object Identification in Large-scale Images</a>, ICESS 2016, Japan, 14 Nov. 2016.
 
 Semin Kang, Sung-Soo Kim, Jongho Won, <strong>Young-Min Kang</strong>.
 <a href="https://github.com/dknife/publishedPapers/raw/master/AB2015ICITCS_BCSCX.pdf">Bidirectional Constructive Crossover for Evolutionary Approach to Travelling Salesman Problem</a>, ICITCS 2015, Kuala Lumpur, 2015.
