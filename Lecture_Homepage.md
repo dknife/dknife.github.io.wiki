@@ -9,6 +9,11 @@ Jump to
 
 Young-Min's lectures
 
+### 2023 Spring Lecture
+
+[Machine Learning Basics](https://github.com/dknife/2023ML)
+
+
 ### 2022 Fall Lecture
 
 [3D Computer Graphics](https://github.com/dknife/2022Graphics)
