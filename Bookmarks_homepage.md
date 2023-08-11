@@ -4,6 +4,7 @@ Jump to
 | [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
 
 
+
 ## 특강 임시
 
 [[Pandas 강의 - 창원대학교 11월 29일|Pandas20191129_CWNU]]
@@ -64,3 +65,8 @@ theniunproject.com
 ## 중국 국가 혁신 자료
 
 [国家形象创新与融合](https://cread.jd.com/read/startRead.action?bookId=30407288&readType=1)
+
+## 입시
+
+지원자 상담시스템 (https://r4.tu.ac.kr/admin/login.php)
+게임그래픽학과 영상자료 (https://youtube.com/@TU-GameGraphicDesign)
