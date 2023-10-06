@@ -21,4 +21,4 @@ Contact
 
 Send your email to young.min.kang at gmail.com.
 
-<img src="https://github.com/dknife/2023Capstone2/raw/main/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C1.PNG">
+<img src="https://github.com/dknife/2023Capstone2/blob/main/%ED%8F%AC%EC%8A%A4%ED%84%B0.PNG">
