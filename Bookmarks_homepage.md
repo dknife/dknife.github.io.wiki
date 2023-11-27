@@ -9,6 +9,19 @@ Jump to
 
 [[Pandas 강의 - 창원대학교 11월 29일|Pandas20191129_CWNU]]
 
+### AI Tools
+
+https://perplexity.ai/ 질문에 대한 1-쪽 보고서 작성
+
+https://www.connectedpapers.com/ 특정 논문 및 주제 대상 문헌 인용 관계 분석
+
+https://elicit.org qhrtn 복수 논문에서 개념 탐색 및 연구 관련 질문 답변
+
+https://typeset.io/ 논문 일기 copilot 제공
+
+https://scite.ai 스마트 인용 기반 논문 발견 평가
+
+
 ## Languages
 
 ### Powerpoint templates
