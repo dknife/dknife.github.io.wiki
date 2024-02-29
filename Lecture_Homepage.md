@@ -13,9 +13,9 @@ Young-Min's lectures
 
 [Web Programming](https://github.com/dknife/2024Web)
 
-[Machine Learning Basics]()
+[Machine Learning Basics]((https://github.com/dknife/2024MachineLearning)
 
-[Discrete Math]()
+[Discrete Math]((https://github.com/dknife/2024DiscreteMath)
 
 ### 2023 Fall Lecture
 
