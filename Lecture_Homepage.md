@@ -9,6 +9,14 @@ Jump to
 
 Young-Min's lectures
 
+### 2024 Spring Lecture
+
+[Web Programming]()
+
+[Machine Learning Basics]()
+
+[Discrete Math]()
+
 ### 2023 Fall Lecture
 
 [Web Programming](https://github.com/dknife/2023Web)
@@ -18,14 +26,6 @@ Young-Min's lectures
 [Game Math](https://github.com/dknife/2023GMath)
 
 [Capstone Design](https://github.com/dknife/2023Capstone2)
-
-### 2024 Spring Lecture
-
-[Web Programming]()
-
-[Machine Learning Basics]()
-
-[Discrete Math]()
 
 ### 2023 Spring Lecture
 
