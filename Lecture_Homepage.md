@@ -19,6 +19,14 @@ Young-Min's lectures
 
 [Capstone Design](https://github.com/dknife/2023Capstone2)
 
+### 2024 Spring Lecture
+
+[Web Programming]()
+
+[Machine Learning Basics]()
+
+[Discrete Math]()
+
 ### 2023 Spring Lecture
 
 [Machine Learning Basics](https://github.com/dknife/2023ML)
