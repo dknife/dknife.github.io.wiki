@@ -13,10 +13,6 @@ Today's Moon Phase
 
 [Moon Phase](http://dknife.github.io/JSExample/WGL02_MoonPhase/index.html)
 
-Conjugate Gradient Explained in Korean
-
-[An Introduction to the Conjugate Gradient Method without the Agonizing Pain (Korean)](http://dknife.github.io/documentsShare/CGMethod.pdf)
-
 Contact
 
 Send your email to young.min.kang at gmail.com.
