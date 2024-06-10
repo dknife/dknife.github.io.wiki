@@ -10,5 +10,3 @@ Jump to
 | [[Publications|homepage_publication]] |
 
 | [[Projects|homepage_projects]] | 
-
-| [[Book Writing Projects|homepage_bookWritings]] | 
