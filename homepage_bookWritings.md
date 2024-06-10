@@ -7,6 +7,3 @@ Jump to
 
 
 ### Book Writing Projects
-
-[[Python TextBook|https://drive.google.com/drive/folders/1s1DHJoBp6PSDYYGauQtixZDBypQ7d-Eg]]
-
