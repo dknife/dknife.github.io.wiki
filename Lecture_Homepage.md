@@ -9,6 +9,14 @@ Jump to
 
 Young-Min's lectures
 
+### 2024 Fall Lecture
+
+[3D Graphics Programming](https://github.com/dknife/2024Graphics)
+
+[Web Programming](https://github.com/dknife/2024WebProgramming)
+
+[Game Math](https://github.com/dknife/2024GameMath)
+
 ### 2024 Spring Lecture
 
 [Web Programming](https://github.com/dknife/2024Web)
