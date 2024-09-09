@@ -25,6 +25,8 @@ Young-Min's lectures
 
 [Discrete Math](https://github.com/dknife/2024DiscreteMath)
 
+[Mentoring 2/4]
+
 ### 2023 Fall Lecture
 
 [Web Programming](https://github.com/dknife/2023Web)
