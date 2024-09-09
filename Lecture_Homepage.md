@@ -17,6 +17,8 @@ Young-Min's lectures
 
 [Game Math](https://github.com/dknife/2024GameMath)
 
+[Mentoring 2/4](https://github.com/dknife/2024Mentoring)
+
 ### 2024 Spring Lecture
 
 [Web Programming](https://github.com/dknife/2024Web)
@@ -25,7 +27,7 @@ Young-Min's lectures
 
 [Discrete Math](https://github.com/dknife/2024DiscreteMath)
 
-[Mentoring 2/4]
+
 
 ### 2023 Fall Lecture
 
