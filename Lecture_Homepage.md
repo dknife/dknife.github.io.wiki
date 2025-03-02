@@ -9,6 +9,16 @@ Jump to
 
 Young-Min's lectures
 
+### 2025 Spring Lecture
+
+[2D Game Programming](https://github.com/dknife/2025_2DGame)
+
+[Machine Learning Basics and Practice](https://github.com/dknife/2025_ML)
+
+[Python for Problem Solving](https://github.com/dknife/2025_Python)
+
+[Game Math](https://github.com/dknife/2025_GameMath)
+
 ### 2024 Fall Lecture
 
 [3D Graphics Programming](https://github.com/dknife/2024Graphics)
