@@ -19,6 +19,8 @@ Young-Min's lectures
 
 [Game Math](https://github.com/dknife/2025_GameMath)
 
+[Mentoring Lectures](https://github.com/dknife/2025_Mentoring)
+
 ### 2024 Fall Lecture
 
 [3D Graphics Programming](https://github.com/dknife/2024Graphics)
