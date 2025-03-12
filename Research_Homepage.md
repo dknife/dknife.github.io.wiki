@@ -1,12 +1,12 @@
 [To Home](https://github.com/dknife/dknife.github.io/wiki)
 
 Jump to 
-| [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
+| [[연구|Research_Homepage]] |  [[강의|Lecture_Homepage]] | [[북마크|Bookmarks_homepage]] |
 
 
-## Young-Min's Research Homepage
+## 강영민 교수의 연구 홈페이지
 
 
-| [[Publications|homepage_publication]] |
+| [[연구실적|homepage_publication]] |
 
-| [[Projects|homepage_projects]] | 
+| [[프로젝트|homepage_projects]] | 
