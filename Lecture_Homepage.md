@@ -1,87 +1,83 @@
 [To Home](https://github.com/dknife/dknife.github.io/wiki)
 
-2021 Graphics Text Book: http://math.hws.edu/graphicsbook/
-
 Jump to 
-| [[Research|Research_Homepage]] |  [[Lectures|Lecture_Homepage]] | [[Bookmarks|Bookmarks_homepage]] |
+| [[연구|Research_Homepage]] |  [[강의|Lecture_Homepage]] | [[북마크|Bookmarks_homepage]] |
 
 [[참고: Visual Studio Code에서 C++ 사용하기|CPP_With_VSCode]]
 
-Young-Min's lectures
+강영민 교수의 강의 목록
 
-### 2025 Spring Lecture
+### 2025 1학기
 
 [2D Game Programming](https://github.com/dknife/2025_2DGame)
 
-[Machine Learning Basics and Practice](https://github.com/dknife/2025_ML)
+[머신러닝 기초 실습](https://github.com/dknife/2025_ML)
 
-[Python for Problem Solving](https://github.com/dknife/2025_Python)
+[게임수학](https://github.com/dknife/2025_GameMath)
 
-[Game Math](https://github.com/dknife/2025_GameMath)
+[멘토링](https://github.com/dknife/2025_Mentoring)
 
-[Mentoring Lectures](https://github.com/dknife/2025_Mentoring)
+### 2024 2학기
 
-### 2024 Fall Lecture
+[3D 그래픽스 프로그래밍'](https://github.com/dknife/2024Graphics)
 
-[3D Graphics Programming](https://github.com/dknife/2024Graphics)
+[웹프로그래밍](https://github.com/dknife/2024WebProgramming)
 
-[Web Programming](https://github.com/dknife/2024WebProgramming)
+[게임수학](https://github.com/dknife/2024GameMath)
 
-[Game Math](https://github.com/dknife/2024GameMath)
+[멘토링 2/4](https://github.com/dknife/2024Mentoring)
 
-[Mentoring 2/4](https://github.com/dknife/2024Mentoring)
+### 2024 1학기
 
-### 2024 Spring Lecture
+[웹프로그래밍](https://github.com/dknife/2024Web)
 
-[Web Programming](https://github.com/dknife/2024Web)
-
-[Machine Learning Basics](https://github.com/dknife/2024MachineLearning)
+[머신러닝 Basics](https://github.com/dknife/2024MachineLearning)
 
 [Discrete Math](https://github.com/dknife/2024DiscreteMath)
 
 
 
-### 2023 Fall Lecture
+### 2023 2학기
 
-[Web Programming](https://github.com/dknife/2023Web)
+[웹프로그래밍](https://github.com/dknife/2023Web)
 
-[3D Graphics Programming](https://github.com/dknife/2023Graphics)
+[3D 그래픽스 프로그래밍'](https://github.com/dknife/2023Graphics)
 
-[Game Math](https://github.com/dknife/2023GMath)
+[게임수학](https://github.com/dknife/2023GMath)
 
 [Capstone Design](https://github.com/dknife/2023Capstone2)
 
-### 2023 Spring Lecture
+### 2023 1학기
 
-[Machine Learning Basics](https://github.com/dknife/2023ML)
+[머신러닝 Basics](https://github.com/dknife/2023ML)
 
 
-### 2022 Fall Lecture
+### 2022 2학기
 
 [3D Computer Graphics](https://github.com/dknife/2022Graphics)
 
 
-### 2022 Spring Lecture
+### 2022 1학기
 
-[Machine Learning](https://github.com/dknife/2022MLClass)
+[머신러닝](https://github.com/dknife/2022MLClass)
 
-### 2021 Fall Lecture
+### 2021 2학기
 
 [3D Computer Graphics](https://github.com/dknife/2021Graphics)
 
 ### 2020 Fall ~ 2021 Spring: Sabbatical Year
 
-### 2020 Spring Lectures
+### 2020 1학기
 
 [All Lectures are on-line](https://ecampus.tu.ac.kr)
 
 [Capstone Design](https://drive.google.com/drive/folders/19xQMeHqelZIOVeSCo9ZyDH1wuo8cKOC4?usp=sharing)
 
-### 2019 Fall Lectures 
+### 2019 2학기
 
 [3D Graphics](https://github.com/dknife/2019_3D_Graphics/wiki)
 
-[Game Math](https://github.com/dknife/2019_2_GameMath/wiki)
+[게임수학](https://github.com/dknife/2019_2_GameMath/wiki)
 
 [Capstone Design](https://github.com/dknife/2019Capstone/wiki)
 
@@ -89,67 +85,65 @@ Young-Min's lectures
 
 
 
-### 2019 Spring Lectures 
+### 2019 1학기
 
 [Java Programming](https://github.com/dknife/OOP2019/wiki)
 
 [Physics-based Modeling](https://github.com/dknife/PBM2019/wiki)
 
-### 2018 Fall Lectures 
+### 2018 2학기 
 
-[Game Math](https://github.com/dknife/201802_GameMath/wiki)
+[게임수학](https://github.com/dknife/201802_GameMath/wiki)
 
 [Graphics](https://github.com/dknife/201802_Graphics/wiki)
 
 [GPU Programming](https://github.com/dknife/201802_GPUProgramming/wiki)
 
 
-### 2018 Spring Lectures 
+### 2018 1학기
 
 [Java Programming](https://github.com/dknife/TUGameOOP2018/wiki)
 
 [Physics-based Modeling](https://github.com/dknife/PBM2018/wiki)
 
-### 2017 Fall Lectures 
+### 2017 2학기
 
 [Math for Game Programming](https://github.com/dknife/GameMath2017/wiki)
 
-[3D Graphics Programming](https://github.com/dknife/Graphics2017/wiki)
+[3D 그래픽스 프로그래밍'](https://github.com/dknife/Graphics2017/wiki)
 
 [Graduate School](https://github.com/dknife/Graduate2017_Autumn/wiki)
 
-### 2017 Spring Lectures 
+### 2017 1학기
 
 [Java Programming](https://github.com/dknife/OOP2017Java/wiki)
 
 [Physics-based Modeling](https://github.com/dknife/PBM2017/wiki)
 
-### 2016 Fall Lectures 
+### 2016 2학기 
 
 [Math for Game Programming](https://github.com/dknife/201602_GameMath/wiki)
 
-[3D Graphics Programming](https://github.com/dknife/201602_Graphics/wiki)
+[3D 그래픽스 프로그래밍'](https://github.com/dknife/201602_Graphics/wiki)
 
 
-### 2016 Spring Lectures 
+### 2016 1학기
 
 [Java Programming](https://github.com/dknife/2016LecOOPJava/wiki)
 
 [Physics-based Modeling](https://github.com/dknife/2016LecPBM/wiki)
 
-### 2015 Fall Lectures 
+### 2015 2학기 
 
 [Math for Game Programming](https://github.com/dknife/201502_GameMath/wiki)
 
-[3D Graphics Programming](https://github.com/dknife/201502_Graphics/wiki)
+[3D 그래픽스 프로그래밍'](https://github.com/dknife/201502_Graphics/wiki)
 
-### 2015 Spring Lectures 
+### 2015 1학기
 
 [Java Programming](https://github.com/dknife/201501LEC_OOP_JAVA/wiki)
 
 [Physics-based Modeling](https://github.com/dknife/201501Lec_GamePhysics/wiki)
 
 
-### Contact
 
-Send your email to young.min.kang at gmail.com.
