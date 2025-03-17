@@ -9,7 +9,7 @@ Jump to
 
 ### 2025 1학기
 
-[2D Game Programming](https://github.com/dknife/2025_2DGame)
+[2D 게임 프로그래밍 (with Unity)](https://github.com/dknife/2025_2DGame)
 
 [머신러닝 기초 실습](https://github.com/dknife/2025_ML)
 
