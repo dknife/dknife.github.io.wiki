@@ -7,6 +7,17 @@ Jump to
 
 강영민 교수의 강의 목록
 
+
+### 2025 2학기
+
+[파이썬으로 문제해결 하기(https://github.com/dknife/2025_2_Python)
+
+[게임엔진 기초](https://github.com/dknife/2025_2_GameEngine)
+
+[3D 그래픽스 프로그래밍](https://github.com/dknife/2025_2_Graphics)
+
+[캡스톤 디자인](https://github.com/dknife/2025_2_Capstone)
+
 ### 2025 1학기
 
 [2D 게임 프로그래밍 (with Unity)](https://github.com/dknife/2025_2DGame)
