@@ -10,7 +10,7 @@ Jump to
 
 ### 2025 2학기
 
-[파이썬으로 문제해결 하기(https://github.com/dknife/2025_2_Python)
+[파이썬으로 문제해결 하기](https://github.com/dknife/2025_2_Python)
 
 [게임엔진 기초](https://github.com/dknife/2025_2_GameEngine)
 
