@@ -10,7 +10,7 @@ Jump to
 
 ### 2026 1학기 부터는 동명대학교 E-Campus 사이트에서 수업을 관리합니다.
 
-[동명대학교 E-Campus](ecampus.tu.ac.kr)
+[[동명대학교 E-Campus]](ecampus.tu.ac.kr)
 
 ### 2025 2학기
 
