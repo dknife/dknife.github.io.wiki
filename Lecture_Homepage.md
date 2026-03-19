@@ -8,6 +8,10 @@ Jump to
 강영민 교수의 강의 목록
 
 
+### 2026 1학기 부터는 동명대학교 E-Campus 사이트에서 수업을 관리합니다.
+
+[동명대학교 E-Campus](ecampus.tu.ac.kr)
+
 ### 2025 2학기
 
 [파이썬으로 문제해결 하기](https://github.com/dknife/2025_2_Python)
